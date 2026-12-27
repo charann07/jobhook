@@ -1,0 +1,323 @@
+{
+ "Apex Systems": {
+  "status": "manual",
+  "message": "Its terms allow personal use only",
+  "checked": "2026-12-27"
+ },
+ "Matlen Silver": {
+  "status": "works",
+  "message": "",
+  "name": "Matlen Silver",
+  "url": "https://matlensilver.com/jobs/",
+  "link": "matlensilver\\.com/job/",
+  "next": "https://matlensilver.com/jobs/page/{n}/",
+  "checked": "2026-12-27"
+ },
+ "Beacon Hill": {
+  "status": "works",
+  "message": "",
+  "name": "Beacon Hill",
+  "url": "https://bhsg.com/jobs/job-search/",
+  "link": "bhsg\\.com/jobs/job/",
+  "next": null,
+  "checked": "2026-12-27"
+ },
+ "Insight Global": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "Addison Group": {
+  "status": "manual",
+  "message": "Its terms mention \"personal non-commercial use\", so automated searching may not be allowed",
+  "checked": "2026-12-27"
+ },
+ "Method360": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "Codeforce": {
+  "status": "works",
+  "message": "",
+  "url": "https://codeforce.com/jobs/",
+  "link": "https://codeforce\\.com/jobs/(?=[^#/?]*(?:[a-z0-9]+-){2}[a-z0-9])",
+  "example": "Head – Sales / P&L (India Staffing)",
+  "checked": "2026-12-27"
+ },
+ "W3Global": {
+  "status": "works",
+  "message": "",
+  "url": "https://www.w3global.com/search-jobs.php",
+  "link": "https://www\\.w3global\\.com/job\\-openings/job/(?=[^#]*(?:\\d{3}|[a-z0-9]{15}))",
+  "example": "Restoration Engineer/Restoration Project Manager",
+  "checked": "2026-12-27"
+ },
+ "Vaco": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "Computer Futures": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "Randstad": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "TEKsystems": {
+  "status": "manual",
+  "message": "Its terms mention \"personal, noncommercial use\", so automated searching may not be allowed",
+  "checked": "2026-12-27"
+ },
+ "Nigel Frank": {
+  "status": "manual",
+  "message": "Its terms mention \"scrape\", so automated searching may not be allowed",
+  "checked": "2026-12-27"
+ },
+ "Brooksource": {
+  "status": "nodates",
+  "message": "",
+  "url": "https://jobs.brooksource.com/",
+  "link": "https://jobs\\.brooksource\\.com/jobs/job/(?=[^#]*(?:\\d{3}|[a-z0-9]{15}))",
+  "example": "UI & Workflow Architect",
+  "checked": "2026-12-27"
+ },
+ "Clearbridge": {
+  "status": "nodates",
+  "message": "",
+  "url": "https://clearbridgetech.com/career-portal/",
+  "link": "https://clearbridgetech\\.com/job/(?=[^#]*(?:\\d{3}|[a-z0-9]{15}))",
+  "example": "Windows & Linux Systems Administrator",
+  "checked": "2026-12-27"
+ },
+ "GlobalLogic": {
+  "status": "manual",
+  "message": "The site doesn't allow automated reading",
+  "checked": "2026-12-27"
+ },
+ "IIC": {
+  "status": "works",
+  "message": "",
+  "url": "https://www.iic.com/current-openings",
+  "link": "https://www\\.iic\\.com/job\\-opening/(?=[^#]*(?:\\d{3}|[a-z0-9]{15}))",
+  "example": "Distribution Associate",
+  "checked": "2026-12-27"
+ },
+ "Tech Providers": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "3B Staffing": {
+  "status": "manual",
+  "message": "Didn't open, or took too long",
+  "checked": "2026-12-27"
+ },
+ "INSPYR Solutions": {
+  "status": "nodates",
+  "message": "",
+  "url": "https://www.inspyrsolutions.com/job-search/",
+  "link": "https://www\\.inspyrsolutions\\.com/job/(?=[^#]*(?:\\d{3}|[a-z0-9]{15}))",
+  "example": "Financial Crimes & Regulatory Audit Consultant",
+  "checked": "2026-12-27"
+ },
+ "Apptad": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "Avanciers": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "BCforward": {
+  "status": "manual",
+  "message": "Didn't open, or took too long",
+  "checked": "2026-12-27"
+ },
+ "Bravens": {
+  "status": "manual",
+  "message": "Uses JobDiva",
+  "checked": "2026-12-27"
+ },
+ "Compunnel": {
+  "status": "works",
+  "message": "",
+  "url": "https://www.compunnel.com/job-search/?keyword=&location_id=1&location=United+States",
+  "link": "https://staffline\\.compunnel\\.com/Support/UploadResume\\?.*JobId=\\w{2}",
+  "example": "Senior Data Engineer GCP",
+  "checked": "2026-12-27"
+ },
+ "AVTECH Solutions": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "OrangePeople": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "Eleven Recruiting": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "Brillius": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "Innova Solutions": {
+  "status": "manual",
+  "message": "Asks you to confirm you're human",
+  "checked": "2026-12-27"
+ },
+ "HYR Global Source": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "Yoh": {
+  "status": "nodates",
+  "message": "",
+  "url": "https://jobs.yoh.com/#/",
+  "link": "https://jobs\\.yoh\\.com/job\\-details/(?=[^#]*(?:\\d{3}|[a-z0-9]{15}))",
+  "example": "Capital Project Manager",
+  "checked": "2026-12-27"
+ },
+ "Alderson Loop": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "Akkodis": {
+  "status": "manual",
+  "message": "Couldn't read its terms",
+  "checked": "2026-12-27"
+ },
+ "System One": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "Mitchell Martin": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "KellyMitchell": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "Kelly": {
+  "status": "manual",
+  "message": "Its terms mention \"spiders\", so automated searching may not be allowed",
+  "checked": "2026-12-27"
+ },
+ "Artech": {
+  "status": "manual",
+  "message": "Didn't open, or took too long",
+  "checked": "2026-12-27"
+ },
+ "Infobahn Softworld": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "Synechron": {
+  "status": "manual",
+  "message": "Its terms mention \"personal and non-commercial use\", so automated searching may not be allowed",
+  "checked": "2026-12-27"
+ },
+ "Motion Recruitment": {
+  "status": "nodates",
+  "message": "",
+  "url": "https://motionrecruitment.com/tech-jobs",
+  "link": "https://motionrecruitment\\.com/tech\\-jobs/(?=[^#]*(?:\\d{3}|[a-z0-9]{15}))",
+  "example": "Senior C# .NET developer // Must be near Boston",
+  "checked": "2026-12-27"
+ },
+ "Michael Page": {
+  "status": "manual",
+  "message": "Its terms mention \"personal use\", so automated searching may not be allowed",
+  "checked": "2026-12-27"
+ },
+ "EPAM": {
+  "status": "manual",
+  "message": "The site doesn't allow automated reading",
+  "checked": "2026-12-27"
+ },
+ "InnoSoul": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "Harnham": {
+  "status": "nodates",
+  "message": "",
+  "url": "https://www.harnham.com/job-search/?_location=united-states&_job_type=contract",
+  "link": "https://www\\.harnham\\.com/job/(?=[^#]*(?:\\d{3}|[a-z0-9]{15}))",
+  "example": "DATA SCIENTIST",
+  "checked": "2026-12-27"
+ },
+ "SysMind": {
+  "status": "manual",
+  "message": "Couldn't find its job list",
+  "checked": "2026-12-27"
+ },
+ "Eclaro": {
+  "status": "nodates",
+  "message": "",
+  "url": "https://www.careers-eclaro.com/job-search?country_code=US",
+  "link": "https://www\\.careers\\-eclaro\\.com/job/(?=[^#]*(?:\\d{3}|[a-z0-9]{15}))",
+  "example": "Advanced Cloud Based Programmer",
+  "checked": "2026-12-27"
+ },
+ "Robert Half": {
+  "status": "manual",
+  "message": "Its terms don't allow automated searching",
+  "checked": "2026-12-27"
+ },
+ "Aditi Consulting": {
+  "status": "manual",
+  "message": "Asks you to confirm you're human",
+  "checked": "2026-12-27"
+ },
+ "Axelon": {
+  "status": "manual",
+  "message": "Uses JobDiva",
+  "checked": "2026-12-27"
+ },
+ "LeadStack": {
+  "status": "manual",
+  "message": "Uses JobDiva",
+  "checked": "2026-12-27"
+ },
+ "JobDiva portal A": {
+  "status": "manual",
+  "message": "Asks you to confirm you're human",
+  "checked": "2026-12-27"
+ },
+ "JobDiva portal B": {
+  "status": "manual",
+  "message": "Asks you to confirm you're human",
+  "checked": "2026-12-27"
+ },
+ "ICONMA": {
+  "status": "manual",
+  "message": "Asks you to confirm you're human",
+  "checked": "2026-12-27"
+ },
+ "APN Consulting": {
+  "status": "manual",
+  "message": "Asks you to confirm you're human",
+  "checked": "2026-12-27"
+ }
+}
