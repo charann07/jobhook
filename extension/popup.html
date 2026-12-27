@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RoleHook</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header><span class="float"></span><b>RoleHook</b>
+  <nav><button id="tab-job" aria-pressed="true">This job</button><button id="tab-me" aria-pressed="false">My details</button></nav></header>
+
+<main id="job">
+  <p id="status" role="status">Reading this page</p>
+  <div id="result" hidden>
+    <h1 id="title"></h1>
+    <div id="verdict"><strong id="score"></strong><div><span class="track"><i id="fill-line"></i><span class="float" id="marker"></span></span><b id="label"></b></div></div>
+    <p id="flags" class="flags" hidden></p>
+    <div id="skills"></div>
+    <details><summary>How this was scored</summary><table id="parts"></table><p class="soft">This is an estimate. Employers' systems score differently.</p></details>
+  </div>
+  <button id="fill" class="main">Fill in this page's form</button>
+  <div id="filled" role="status"></div>
+</main>
+
+<form id="me" hidden>
+  <p class="soft">Saved only in this browser, on this computer.</p>
+  <div class="two"><label>First name<input name="first"></label><label>Last name<input name="last"></label></div>
+  <label>Email<input name="email" type="email"></label>
+  <div class="two"><label>Phone<input name="phone"></label><label>City, state<input name="city"></label></div>
+  <label>Country<input name="country"></label>
+  <label>LinkedIn URL<input name="linkedin"></label>
+  <label>Website<input name="website"></label>
+  <label>Resume file to attach (PDF or Word)<input id="file" type="file" accept=".pdf,.doc,.docx"></label>
+  <p id="filename" class="soft"></p>
+  <label>Resume text, used for the score<textarea name="resumeText" rows="6" placeholder="Open your resume, select all, copy, and paste it here"></textarea></label>
+  <button class="main">Save details</button> <button type="button" id="clear">Delete everything</button>
+  <p id="saved" role="status"></p>
+</form>
+<script src="score.js"></script>
+<script src="page.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>

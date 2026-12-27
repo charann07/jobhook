@@ -1,0 +1,176 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RoleHook</title><meta name="description" content="RoleHook finds recent jobs, scores them against your resume and fills in the application form.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='white' stroke='%2314213d' stroke-width='3'/><path d='M3 16a13 13 0 0 1 26 0z' fill='%23d43d2a'/></svg>">
+<style>
+:root{--ink:#14213d;--soft:#53607a;--paper:#fff;--mist:#e8edf3;--line:#c8d2de;--float:#d43d2a;--good:#17694c;--mid:#855300;--low:#6b7280}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "Avenir Next",Avenir,"Nunito Sans","Segoe UI",sans-serif}
+h1,h2,h3,p{margin:0}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid #3a78d6;outline-offset:2px}
+input{width:100%;font:inherit;color:inherit;padding:9px 11px;border:1px solid #8592a6;border-radius:4px;background:#fff}
+label{font-size:14px;color:var(--soft)}
+label input{margin-top:3px;font-size:16px;color:var(--ink)}
+button,.button{font:inherit;font-weight:600;padding:9px 18px;border:1px solid var(--ink);border-radius:4px;background:var(--ink);color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+button.quiet,.button.quiet{background:none;color:var(--ink)}
+button:disabled{opacity:.45;cursor:not-allowed}
+.soft{color:var(--soft);font-size:14px}
+
+.top{background:var(--ink);color:#fff;display:flex;align-items:center;gap:36px;padding:0 28px;min-height:60px;flex-wrap:wrap}
+.name{font-size:22px;font-weight:700;letter-spacing:-.02em;text-decoration:none;display:flex;align-items:center;gap:10px}
+.top nav{display:flex;gap:4px;align-self:stretch}
+.top nav a{text-decoration:none;padding:18px 14px 14px;border-bottom:4px solid transparent;color:#cdd6e6}
+.top nav a[aria-current]{color:#fff;border-color:var(--float);font-weight:600}
+.float{display:inline-block;width:14px;height:14px;border-radius:50%;border:2px solid var(--ink);background:linear-gradient(var(--float) 50%,#fff 50%);flex:none}
+.top .float{width:20px;height:20px;border-color:#fff}
+
+.search{background:var(--mist);padding:20px 28px;display:flex;gap:14px;align-items:end;flex-wrap:wrap}
+.search label{flex:1 1 220px;max-width:360px}
+.note{padding:12px 28px;background:#fdf3d8;border-bottom:1px solid #e8d49a}
+.note progress{width:160px;margin-left:10px;accent-color:var(--float);vertical-align:middle}
+
+.bar{display:flex;gap:20px;align-items:center;padding:16px 28px;flex-wrap:wrap}
+.bar h1{font-size:20px;font-weight:600;margin-right:auto}
+.sort button{padding:5px 12px;font-weight:500;border-color:var(--line);background:none;color:var(--ink);font-size:14px}
+.sort button[aria-pressed=true]{background:var(--mist);border-color:var(--ink)}
+
+.desk{padding-bottom:0!important;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(320px,1fr);border-top:1px solid var(--line);align-items:start;padding-bottom:90px}
+.jobs{list-style:none;margin:0;padding:0;border-right:1px solid var(--line);min-height:60vh}
+.row{display:grid;grid-template-columns:22px minmax(0,1fr) 150px 84px;gap:16px;align-items:center;padding:13px 20px 13px 28px;border-bottom:1px solid var(--line);cursor:pointer}
+.row:hover{background:#f6f8fb}
+.jobs li.on .row{background:var(--mist);box-shadow:inset 4px 0 var(--float)}
+.row input{width:19px;height:19px;margin:0;accent-color:var(--float)}
+.row .title{all:unset;cursor:pointer;font-weight:600;line-height:1.35;display:block}
+.row .title:focus-visible{outline:3px solid #3a78d6;outline-offset:2px}
+.row .when{text-align:right}
+.match{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center;font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+.match.none{display:block;font-size:14px;font-weight:400;color:var(--soft)}
+.track{display:block;position:relative;height:2px;background:var(--line);margin:0 7px}
+.track i{position:absolute;left:0;top:0;height:2px;background:currentColor}
+.track .float{position:absolute;top:-6px;margin-left:-7px}
+.strong{color:var(--good)}.possible{color:var(--mid)}.weak{color:var(--low)}
+
+.panel{position:sticky;top:0;padding:24px 28px;max-height:100vh;overflow:auto}
+.panel h2{font-size:24px;line-height:1.2;letter-spacing:-.015em}
+.panel h3{font-size:16px;margin:22px 0 6px}
+.verdict{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;margin:20px 0 4px}
+.verdict b{font-size:52px;line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.flags{margin:16px 0 0;padding:10px 14px;background:#fbe9e6;border-left:4px solid var(--float)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.tags li{font-size:14px;padding:3px 9px;border-radius:3px;background:#dcefe6;color:#0f4c37}
+.tags.miss li{background:none;box-shadow:inset 0 0 0 1px #8592a6;color:var(--ink)}
+.parts{width:100%;border-collapse:collapse;font-size:14px}
+.parts td,.parts th{padding:7px 0;border-top:1px solid var(--line);text-align:left;vertical-align:top;font-weight:400}
+.parts th{font-weight:600;width:100px}.parts td:last-child{text-align:right;font-variant-numeric:tabular-nums;padding-left:10px}
+
+.tray{position:sticky;bottom:0;background:var(--ink);color:#fff;padding:14px 28px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.tray button{background:var(--float);border-color:var(--float)}
+.tray .soft{color:#cdd6e6;margin-right:auto}
+
+.page{max-width:920px;padding:28px;padding-bottom:70px}
+.page>h1{font-size:26px;letter-spacing:-.02em;margin-bottom:6px}
+.page h2{font-size:18px;margin:30px 0 6px}
+.fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:22px 0}
+.lines{list-style:none;margin:0;padding:0}
+.lines>li{padding:12px 0;border-top:1px solid var(--line);display:flex;gap:6px 20px;flex-wrap:wrap;justify-content:space-between}
+.app{padding:18px 0;border-top:1px solid var(--line)}
+.app header{display:flex;gap:16px;justify-content:space-between;align-items:baseline}
+.app .q{margin:14px 0}.app .q form{display:flex;gap:8px;margin-top:4px;max-width:620px}
+.empty{padding:48px 28px;max-width:560px}.empty h2{font-size:22px;margin-bottom:8px}
+summary{cursor:pointer}
+@media(max-width:860px){
+ .desk{grid-template-columns:1fr}.jobs{border:0}.desk>aside{display:none}
+ .row{grid-template-columns:22px minmax(0,1fr) 92px;padding:13px 16px;gap:12px}.row .when{grid-column:2/4;text-align:left;margin-top:-8px}
+ .jobs .panel{position:static;max-height:none;padding:18px 16px;border-bottom:1px solid var(--line)}
+ .top,.search,.bar,.note,.tray,.page{padding-left:16px;padding-right:16px}.top{gap:0 20px;padding-top:10px}.tray .soft{display:none}.tray{justify-content:space-between}.top nav a{padding:10px 8px 8px}
+ .match{grid-template-columns:30px 1fr}
+}
+
+html{scroll-behavior:smooth}
+.top nav a:hover{color:#fff}
+.intro{padding:64px 28px 48px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,1fr);gap:24px 64px;align-items:end}
+.intro h1{font-size:clamp(38px,5.4vw,68px);line-height:1.02;letter-spacing:-.035em;max-width:12ch}
+.intro p{font-size:19px;max-width:46ch;margin-bottom:22px}
+.sample{padding:10px 28px;background:#fdf3d8;font-size:15px}
+.text{padding:64px 28px;display:grid;grid-template-columns:minmax(200px,1fr) minmax(0,2.4fr);gap:20px 48px;border-top:1px solid var(--line)}
+.text h2{font-size:28px;line-height:1.15;letter-spacing:-.02em}
+.text ol,.text ul{margin:0;padding-left:22px}.text li{padding:0 0 14px 8px;max-width:64ch}.text p{max-width:64ch;margin-bottom:14px}
+footer{background:var(--ink);color:#fff;padding:28px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+dialog{border:0;border-radius:6px;padding:28px;width:min(520px,calc(100vw - 32px));color:var(--ink)}dialog::backdrop{background:rgba(20,33,61,.6)}
+dialog h2{font-size:22px;letter-spacing:-.01em}dialog label{display:block;margin-top:14px}dialog .acts{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+dialog input.done{background:#eef7f2;border-color:var(--good)}
+.jobs{min-height:0}
+@media(max-width:860px){.intro,.text{grid-template-columns:1fr;padding-left:16px;padding-right:16px}.intro{padding-top:40px}.sample,footer{padding-left:16px;padding-right:16px}.text{padding-top:44px;padding-bottom:44px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="top"><a class="name" href="#top"><span class="float"></span>RoleHook</a><nav aria-label="Main"><a href="#demo">Demo</a><a href="#how">How it works</a><a href="#about">About</a></nav></header>
+<main id="top">
+<section class="intro"><h1>Hook the role that fits you</h1><div><p>RoleHook searches staffing agency sites for jobs posted this week, scores each one against your resume, and fills in the application form. You check it and press submit.</p><a class="button" href="#demo">Try the demo</a></div></section>
+<section id="demo" aria-label="Demo"><p class="sample">This is a demo. The jobs, agencies and applicant are made up, and nothing gets sent.</p>
+<form class="search" id="search"><label>Job title<input id="title" placeholder="java, react, devops"></label><label>City or state<input id="place" placeholder="Chicago or TX"></label><button>Search sample jobs</button></form>
+<div class="bar"><h2 id="total" role="status" style="font-size:20px;font-weight:600;margin-right:auto"></h2><div class="sort" role="group" aria-label="Sort jobs"><button type="button" data-sort="new" aria-pressed="false">Newest</button> <button type="button" data-sort="match" aria-pressed="true">Best match</button></div></div>
+<div class="desk"><ul class="jobs"></ul><aside id="side"></aside></div>
+<div class="tray" hidden><b id="count"></b><span class="soft">See how RoleHook fills in the form.</span><button type="button" id="fill">Fill in application</button></div></section>
+<section class="text" id="how"><h2>How it works</h2><ol>
+<li><b>Search.</b> Type a job title once. RoleHook reads the job lists of the agency sites it supports and keeps posts from the last 7 days.</li>
+<li><b>Score.</b> It compares each description with your resume: skills, years of experience, job title and degree. You see what matches and what's missing.</li>
+<li><b>Choose.</b> You pick the jobs worth your time. It points out things like "W2 only" before you apply.</li>
+<li><b>Fill in.</b> It opens each form and enters your details. Questions about gender, race or disability are always left to you.</li>
+<li><b>Submit.</b> You check every form and send it yourself.</li></ol></section>
+<section class="text" id="about"><h2>About this project</h2><div>
+<p>RoleHook is a personal project by Charan. The working version runs on his own computer, so his resume and details never reach this site.</p>
+<p>It's built to skip any site that rules out automated tools or asks visitors to prove they're human. The score is an estimate, and employers' systems score differently.</p>
+<p>Built with Python, Flask, Playwright and plain JavaScript.</p></div></section></main>
+<footer><span>RoleHook</span><span>Built by Charan</span></footer>
+<dialog id="form" aria-labelledby="formtitle"><h2 id="formtitle"></h2><p class="soft" id="formstate" role="status"></p><div id="inputs"></div><div class="acts"><button type="button" id="next"></button><button type="button" class="quiet" id="close">Close</button></div></dialog>
+<script>
+const JOBS = [{"title": "Senior Java Developer", "portal": "Northline Staffing", "place": "Chicago, IL", "age": 0, "score": 94, "have": ["Java", "AWS", "Kafka", "Microservices", "REST", "SQL", "Spring Boot"], "missing": ["Kubernetes"], "nice": ["Terraform"], "flags": ["W2 only"], "parts": [{"name": "Skills", "value": 84, "note": "7 of 9 skills found in your resume"}, {"name": "Experience", "value": 100, "note": "Asks for 8+ years. Your resume shows about 9.6"}, {"name": "Job title", "value": 100, "note": "Close to a title in your resume"}, {"name": "Education", "value": 100, "note": "Meets the degree it asks for"}, {"name": "Easy to read", "value": 100, "note": "Software can find your main sections"}]}, {"title": "Full Stack Java Developer", "portal": "Harbor Talent", "place": "Austin, TX", "age": 1, "score": 85, "have": ["Java", "Docker", "Git", "Jenkins", "PostgreSQL", "React", "Spring Boot"], "missing": ["TypeScript"], "nice": ["GraphQL"], "flags": [], "parts": [{"name": "Skills", "value": 84, "note": "7 of 9 skills found in your resume"}, {"name": "Experience", "value": 100, "note": "Asks for 5+ years. Your resume shows about 9.6"}, {"name": "Job title", "value": 50, "note": "Different from the titles in your resume"}, {"name": "Easy to read", "value": 100, "note": "Software can find your main sections"}]}, {"title": "Backend Engineer", "portal": "Copperleaf Search", "place": "Remote, US", "age": 1, "score": 69, "have": ["AWS", "Docker", "Git", "PostgreSQL", "REST", "Kafka"], "missing": ["Django", "Python"], "nice": ["Terraform"], "flags": [], "parts": [{"name": "Skills", "value": 69, "note": "6 of 9 skills found in your resume"}, {"name": "Experience", "value": 100, "note": "Asks for 4+ years. Your resume shows about 9.6"}, {"name": "Job title", "value": 0, "note": "Different from the titles in your resume"}, {"name": "Easy to read", "value": 100, "note": "Software can find your main sections"}]}, {"title": "DevOps Engineer", "portal": "Northline Staffing", "place": "Denver, CO", "age": 2, "score": 43, "have": ["AWS", "Docker", "Jenkins"], "missing": ["DevOps", "Kubernetes", "Linux", "Python", "Terraform"], "nice": [], "flags": ["Local candidates only"], "parts": [{"name": "Skills", "value": 33, "note": "3 of 8 skills found in your resume"}, {"name": "Experience", "value": 67, "note": "Asks for 5+ years. Your resume shows about 9.6, counted for less because few skills match"}, {"name": "Job title", "value": 0, "note": "Different from the titles in your resume"}, {"name": "Easy to read", "value": 100, "note": "Software can find your main sections"}]}, {"title": "React Developer", "portal": "Harbor Talent", "place": "Charlotte, NC", "age": 3, "score": 77, "have": ["React", "Agile", "Git", "JavaScript", "REST"], "missing": ["CSS", "HTML", "TypeScript"], "nice": [], "flags": ["No corp-to-corp"], "parts": [{"name": "Skills", "value": 67, "note": "5 of 8 skills found in your resume"}, {"name": "Experience", "value": 100, "note": "Asks for 3+ years. Your resume shows about 9.6"}, {"name": "Job title", "value": 50, "note": "Different from the titles in your resume"}, {"name": "Easy to read", "value": 100, "note": "Software can find your main sections"}]}, {"title": ".NET Developer", "portal": "Pinegate Partners", "place": "Dallas, TX", "age": 4, "score": 14, "have": [], "missing": [".NET", "Azure DevOps", "C#", "Entity Framework", "SQL Server"], "nice": [], "flags": ["May not sponsor visas"], "parts": [{"name": "Skills", "value": 0, "note": "0 of 5 skills found in your resume"}, {"name": "Experience", "value": 0, "note": "Asks for 7+ years. Your resume shows about 9.6, counted for less because few skills match"}, {"name": "Job title", "value": 50, "note": "Different from the titles in your resume"}, {"name": "Easy to read", "value": 100, "note": "Software can find your main sections"}]}, {"title": "Data Engineer", "portal": "Copperleaf Search", "place": "Columbus, OH", "age": 5, "score": 53, "have": ["AWS", "Kafka", "SQL"], "missing": ["Airflow", "Python", "Snowflake", "Spark"], "nice": [], "flags": [], "parts": [{"name": "Skills", "value": 43, "note": "3 of 7 skills found in your resume"}, {"name": "Experience", "value": 86, "note": "Asks for 5+ years. Your resume shows about 9.6, counted for less because few skills match"}, {"name": "Job title", "value": 0, "note": "Different from the titles in your resume"}, {"name": "Easy to read", "value": 100, "note": "Software can find your main sections"}]}, {"title": "SAP FICO Consultant", "portal": "Pinegate Partners", "place": "Atlanta, GA", "age": 6, "score": 6, "have": [], "missing": ["SAP FICO", "ABAP", "General ledger", "SAP S/4HANA"], "nice": [], "flags": [], "parts": [{"name": "Skills", "value": 0, "note": "0 of 4 skills found in your resume"}, {"name": "Experience", "value": 0, "note": "Asks for 7+ years. Your resume shows about 9.6, counted for less because few skills match"}, {"name": "Job title", "value": 0, "note": "Different from the titles in your resume"}, {"name": "Easy to read", "value": 100, "note": "Software can find your main sections"}]}];
+const $ = s => document.querySelector(s), ul = $('.jobs'), side = $('#side'), wide = matchMedia('(min-width:861px)');
+const picked = new Set(); let sort = 'match', open = null;
+const level = n => n >= 75 ? ['strong', 'Strong match'] : n >= 50 ? ['possible', 'Possible match'] : ['weak', 'Weak match'];
+const when = n => n === 0 ? 'Today' : n === 1 ? '1 day ago' : n + ' days ago';
+const track = n => `<span class="track ${level(n)[0]}"><i style="width:${n}%"></i><span class="float" style="left:${n}%"></span></span>`;
+const tags = (name, list, miss) => list.length ? `<h3>${name}</h3><ul class="tags ${miss ? 'miss' : ''}">${list.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
+const panel = j => `<div class="panel"><h2>${j.title}</h2><p class="soft">${j.portal}, ${j.place}. Posted ${when(j.age).toLowerCase()}.</p>
+ <div class="verdict ${level(j.score)[0]}"><b>${j.score}</b><div>${track(j.score)}<p style="margin-top:14px;font-weight:600">${level(j.score)[1]}</p></div></div>
+ ${j.flags.length ? `<div class="flags"><b>Check before you apply</b><br>${j.flags.join('. ')}.</div>` : ''}
+ ${tags('In the resume', j.have)}${tags('Asked for, not in the resume', j.missing, 1)}${tags('Nice to have, not in the resume', j.nice, 1)}
+ <h3>How this was scored</h3><table class="parts">${j.parts.map(p => `<tr><th scope="row">${p.name}</th><td>${p.note.replace('your', 'the').replace('Your', 'The')}</td><td>${p.value}%</td></tr>`).join('')}</table></div>`;
+function draw() {
+  const words = $('#title').value.toLowerCase().split(',').map(x => x.trim().split(/\s+/).filter(Boolean)).filter(x => x.length), place = $('#place').value.trim().toLowerCase();
+  const list = JOBS.filter(j => (!words.length || words.some(o => o.every(w => j.title.toLowerCase().split(/[\s]+/).some(t => t.replace(/^\./, '').startsWith(w.replace(/^\./, '')))))) && j.place.toLowerCase().includes(place))
+    .sort((a, b) => sort === 'match' ? b.score - a.score : a.age - b.age);
+  $('#total').textContent = list.length ? `${list.length} sample job${list.length === 1 ? '' : 's'}` : 'No sample jobs match. Try "java" or "react".';
+  if (!list.includes(open)) open = wide.matches ? list[0] || null : null;
+  ul.innerHTML = list.map(j => { const i = JOBS.indexOf(j); return `<li data-i="${i}" class="${j === open ? 'on' : ''}"><div class="row"><input type="checkbox" aria-label="Select ${j.title}" ${picked.has(j) ? 'checked' : ''}>
+   <div><button type="button" class="title" aria-expanded="${j === open}">${j.title}</button><span class="soft">${j.portal}, ${j.place}</span></div>
+   <div class="match ${level(j.score)[0]}" aria-label="Match ${j.score} out of 100">${j.score}${track(j.score)}</div><span class="soft when">${when(j.age)}</span></div>${j === open && !wide.matches ? panel(j) : ''}</li>`; }).join('');
+  side.innerHTML = open && wide.matches ? panel(open) : '';
+  $('.tray').hidden = !picked.size; $('#count').textContent = `${picked.size} job${picked.size === 1 ? '' : 's'} selected`;
+}
+ul.addEventListener('click', e => {
+  const li = e.target.closest('li[data-i]'); if (!li || e.target.closest('.panel')) return;
+  const j = JOBS[li.dataset.i];
+  if (e.target.type === 'checkbox') { e.target.checked ? picked.add(j) : picked.delete(j); $('.tray').hidden = !picked.size; $('#count').textContent = `${picked.size} job${picked.size === 1 ? '' : 's'} selected`; return; }
+  open = open === j && !wide.matches ? null : j; draw(); ul.querySelector(`[data-i="${li.dataset.i}"] .title`).focus({preventScroll: true});
+});
+document.querySelectorAll('[data-sort]').forEach(b => b.addEventListener('click', () => { sort = b.dataset.sort; document.querySelectorAll('[data-sort]').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); }));
+$('#search').addEventListener('submit', e => { e.preventDefault(); draw(); }); wide.addEventListener('change', draw);
+const ANSWERS = [['Full name', 'Maya Lopez'], ['Email', 'maya@example.com'], ['Phone', '555-0100'], ['Resume', 'Maya_Lopez_Resume.pdf'], ['Why do you want this role?', '']];
+let queue = [], run = 0;
+async function fill() {
+  const j = queue.shift(), me = ++run; if (!j) { $('#form').close(); picked.clear(); draw(); return; }
+  $('#formtitle').textContent = j.title; $('#formstate').textContent = 'Filling in the form'; $('#next').hidden = true;
+  $('#inputs').innerHTML = ANSWERS.map(a => `<label>${a[0]}<input readonly></label>`).join('');
+  const quick = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  for (const [i, a] of ANSWERS.entries()) {
+    const box = $('#inputs').querySelectorAll('input')[i];
+    for (let n = 1; n <= a[1].length; n++) { if (me !== run) return; box.value = a[1].slice(0, n); if (!quick) await new Promise(r => setTimeout(r, 22)); }
+    if (a[1]) box.className = 'done'; else box.placeholder = 'Left for you to answer';
+  }
+  $('#formstate').textContent = '4 of 5 filled in. You answer the last one, check the rest and submit.'; $('#next').textContent = queue.length ? 'Next application' : 'Finish demo'; $('#next').hidden = false;
+}
+$('#fill').addEventListener('click', () => { queue = [...picked]; $('#form').showModal(); fill(); });
+$('#next').addEventListener('click', fill); $('#close').addEventListener('click', () => $('#form').close()); $('#form').addEventListener('close', () => run++);
+draw();
+</script></body></html>

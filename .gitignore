@@ -1,0 +1,13 @@
+# Private files that must never go online
+data/
+*.pdf
+*.doc
+*.docx
+.env
+.env.*
+
+# Not needed
+venv/
+__pycache__/
+.vercel/
+.DS_Store

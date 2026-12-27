@@ -1,0 +1,34 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{width:380px;margin:0;color:#14213d;background:#fff;font:15px/1.45 "Avenir Next",Avenir,"Segoe UI",sans-serif}
+header{background:#14213d;color:#fff;display:flex;align-items:center;gap:9px;padding:0 16px;font-size:17px}
+nav{margin-left:auto;display:flex}
+nav button{background:none;border:0;border-bottom:4px solid transparent;border-radius:0;color:#cdd6e6;padding:14px 9px 10px;font-size:14px}
+nav button[aria-pressed=true]{color:#fff;border-color:#d43d2a}
+main,form{padding:16px}
+h1{font-size:19px;line-height:1.25;margin:0}
+h2{font-size:14px;margin:14px 0 5px}
+p{margin:0 0 10px}
+.soft{color:#53607a;font-size:13px}
+button{font:inherit;font-weight:600;cursor:pointer;border:1px solid #14213d;border-radius:4px;background:none;color:#14213d;padding:8px 14px}
+.main{background:#d43d2a;border-color:#d43d2a;color:#fff;margin-top:14px}
+:focus-visible{outline:3px solid #3a78d6;outline-offset:2px}
+.float{display:inline-block;flex:none;width:16px;height:16px;border-radius:50%;border:2px solid #14213d;background:linear-gradient(#d43d2a 50%,#fff 50%)}
+header .float{border-color:#fff}
+#verdict{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;margin:12px 0}
+#score{font-size:44px;line-height:1;letter-spacing:-.04em}
+.track{display:block;position:relative;height:2px;background:#c8d2de;margin:0 8px 12px}
+.track i{position:absolute;inset:0 auto 0 0;background:currentColor}
+.track .float{position:absolute;top:-7px;margin-left:-8px}
+.strong{color:#17694c}.possible{color:#855300}.weak{color:#5f6775}
+.flags{background:#fbe9e6;border-left:4px solid #d43d2a;padding:8px 12px}
+ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:5px}
+li{font-size:13px;padding:2px 8px;border-radius:3px;background:#dcefe6;color:#0f4c37}
+.miss li{background:none;box-shadow:inset 0 0 0 1px #8592a6;color:#14213d}
+details{margin-top:14px}summary{cursor:pointer}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:6px 0}
+td{border-top:1px solid #c8d2de;padding:5px 8px 5px 0;vertical-align:top}td:last-child{text-align:right;padding:5px 0}
+label{display:block;font-size:13px;color:#53607a;margin-bottom:10px}
+input,textarea{width:100%;font:inherit;font-size:15px;color:#14213d;border:1px solid #8592a6;border-radius:4px;padding:7px 9px;margin-top:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#filled{margin-top:12px}
