@@ -2,8 +2,13 @@
 
 Hook the role that fits you. A personal project by Charan.
 
-- `index.html` is the demo website. Its jobs, agencies and applicant are made up.
-- `extension/` is a Chrome extension. It scores the job you're viewing against your resume and fills in the application form. You check it and submit it yourself.
+- **Website:** search this week's jobs from staffing agencies and see how well each one matches your resume.
+- **Daily search:** `collector/` runs once a day on GitHub Actions and saves what it finds in `jobs.json`.
+- **Chrome extension:** `extension/` scores the job you're viewing and fills in the application form. You check it and submit it yourself.
+
+## How jobs are collected
+
+The collector follows each site's robots.txt, stops at any "confirm you're human" check, and skips sites whose terms mention automated tools, personal use only, or rules against linking. It saves facts and a link, not the job description. To remove a site, add its name to `EXCLUDED` in `collector/collect.py`.
 
 ## Try the extension
 
@@ -14,6 +19,6 @@ Hook the role that fits you. A personal project by Charan.
 
 ## Privacy
 
-Your details stay in Chrome on your computer. The extension reads a page only when you click its icon. Your details go to a website only when you fill in its form.
+On the website, your profile and resume stay in your browser and are never uploaded. In the extension, your details stay in Chrome on your computer. The extension reads a page only when you click its icon. Your details go to a website only when you fill in its form.
 
 The score is an estimate. Employers' systems score differently.
