@@ -283,41 +283,41 @@
  "Robert Half": {
   "status": "manual",
   "message": "Its terms don't allow automated searching",
-  "checked": "2026-12-27"
+  "checked": "2026-12-28"
  },
  "Aditi Consulting": {
   "status": "manual",
   "message": "Asks you to confirm you're human",
-  "checked": "2026-12-27"
+  "checked": "2026-12-28"
  },
  "Axelon": {
   "status": "manual",
   "message": "Uses JobDiva",
-  "checked": "2026-12-27"
+  "checked": "2026-12-28"
  },
  "LeadStack": {
   "status": "manual",
   "message": "Uses JobDiva",
-  "checked": "2026-12-27"
+  "checked": "2026-12-28"
  },
  "JobDiva portal A": {
   "status": "manual",
   "message": "Asks you to confirm you're human",
-  "checked": "2026-12-27"
+  "checked": "2026-12-28"
  },
  "JobDiva portal B": {
   "status": "manual",
   "message": "Asks you to confirm you're human",
-  "checked": "2026-12-27"
+  "checked": "2026-12-28"
  },
  "ICONMA": {
   "status": "manual",
   "message": "Asks you to confirm you're human",
-  "checked": "2026-12-27"
+  "checked": "2026-12-28"
  },
  "APN Consulting": {
   "status": "manual",
   "message": "Asks you to confirm you're human",
-  "checked": "2026-12-27"
+  "checked": "2026-12-28"
  }
 }
