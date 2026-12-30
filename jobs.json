@@ -1,5 +1,5 @@
 {
-"collected": "2026-12-29T18:00+00:00",
+"collected": "2026-12-30T22:12+00:00",
 "portals": [
 {
 "name": "Apex Systems",
@@ -12,7 +12,7 @@
 "name": "Matlen Silver",
 "url": "https://matlensilver.com/jobs/",
 "on": true,
-"count": 17,
+"count": 19,
 "message": ""
 },
 {
@@ -138,7 +138,7 @@
 "name": "IIC",
 "url": "https://www.iic.com/current-openings",
 "on": true,
-"count": 60,
+"count": 55,
 "message": ""
 },
 {
@@ -201,7 +201,7 @@
 "name": "Compunnel",
 "url": "https://www.compunnel.com/job-search/?keyword=&location_id=1&location=United+States",
 "on": true,
-"count": 31,
+"count": 29,
 "message": ""
 },
 {
@@ -257,7 +257,7 @@
 "name": "Yoh",
 "url": "https://jobs.yoh.com/#/",
 "on": true,
-"count": 9,
+"count": 15,
 "message": ""
 },
 {
@@ -341,7 +341,7 @@
 "name": "Motion Recruitment",
 "url": "https://motionrecruitment.com/tech-jobs",
 "on": true,
-"count": 11,
+"count": 13,
 "message": "Read the first 10 pages only"
 },
 {
@@ -376,8 +376,8 @@
 "name": "Harnham",
 "url": "https://www.harnham.com/job-search/?_location=united-states&_job_type=contract",
 "on": true,
-"count": 12,
-"message": ""
+"count": 0,
+"message": "Found no jobs. Open it yourself to check"
 },
 {
 "name": "SysMind",
@@ -390,7 +390,7 @@
 "name": "Eclaro",
 "url": "https://www.careers-eclaro.com/job-search?country_code=US",
 "on": true,
-"count": 49,
+"count": 52,
 "message": "Read the first 10 pages only"
 }
 ],
@@ -465,14 +465,14 @@
 "title": "Operations Support Consultant",
 "place": "New York, NY",
 "portal": "Eclaro",
-"url": "https://www.careers-eclaro.com/job/6690/operations_support_consultant",
+"url": "https://www.careers-eclaro.com/job/6696/operations_support_consultant",
 "posted": "2027-01-25",
 "facts": {
 "skills": {
+"Salesforce": 1,
 "Quality assurance": 1,
 "Customer service": 1,
 "Salesforce CRM": 0.5,
-"Salesforce": 1,
 "Excel": 1,
 "Compliance": 1
 },
@@ -480,6 +480,30 @@
 "degree": 0,
 "equal": false,
 "flags": []
+}
+},
+{
+"title": "Senior Engineering Project Manager",
+"place": "Hopkinton, MA",
+"portal": "Eclaro",
+"url": "https://www.careers-eclaro.com/job/6695/senior_engineering_project_manager",
+"posted": "2027-01-25",
+"facts": {
+"skills": {
+"Technical writing": 1,
+"Project management": 1,
+"Logistics": 1,
+"AutoCAD": 1,
+"Excel": 1,
+"PMP": 0.5,
+"Compliance": 1
+},
+"years": 0,
+"degree": 1,
+"equal": false,
+"flags": [
+"May not sponsor visas"
+]
 }
 },
 {
@@ -596,6 +620,63 @@
 "flags": [
 "May not sponsor visas"
 ]
+}
+},
+{
+"title": "Solution Architect",
+"place": "San Diego, CA",
+"portal": "Eclaro",
+"url": "https://www.careers-eclaro.com/job/6697/solution_architect",
+"posted": "2027-01-11",
+"facts": {
+"skills": {
+"Recruiting": 1,
+"Data governance": 1,
+"Machine learning": 1,
+"Generative AI": 1,
+"Snowflake": 1,
+"AWS": 1,
+"Azure": 1,
+"Microsoft 365": 1,
+"Informatica": 1,
+"SAP": 1,
+"Power BI": 1,
+"Tableau": 1,
+"GCP": 0.5,
+"Compliance": 1
+},
+"years": 5,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Scrum Master",
+"place": "San Diego, CA",
+"portal": "Eclaro",
+"url": "https://www.careers-eclaro.com/job/6698/scrum_master",
+"posted": "2027-01-11",
+"facts": {
+"skills": {
+"Scrum": 2,
+"Product management": 1,
+"Jira": 1,
+"Confluence": 1,
+"SAFe": 1,
+"Change management": 1,
+"DevOps": 1,
+"Kanban": 1,
+"UX design": 0.5,
+"Data analysis": 1,
+"Agile": 1,
+"Microsoft 365": 1,
+"Compliance": 1
+},
+"years": 5,
+"degree": 2,
+"equal": true,
+"flags": []
 }
 },
 {
@@ -890,12 +971,27 @@
 }
 },
 {
-"title": "IT Consultant",
-"place": "Des Plaines, IL",
-"portal": "Compunnel",
-"url": "https://staffline.compunnel.com/Support/UploadResume?JobId=w868j%2f%2fDiwqKeKYzlYmB5g%3d%3d&Source=4414&EntityGroup=2321",
+"title": "Senior Enterprise System Integration Developer",
+"place": "New York, NY",
+"portal": "Eclaro",
+"url": "https://www.careers-eclaro.com/job/6699/senior_enterprise_system_integration_developer",
 "posted": "2027-01-04",
-"facts": null
+"facts": {
+"skills": {
+"Oracle": 1,
+"Requirements gathering": 1,
+"Troubleshooting": 1,
+"Unix": 1,
+"Linux": 1,
+"BigQuery": 1,
+"GCP": 0.5,
+"Compliance": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
 },
 {
 "title": "Business Services Procurement Senior Manager",
@@ -1224,15 +1320,113 @@
 }
 },
 {
-"title": "Bilingual Spanish Front Desk Receptionist",
-"place": "Providence, RI",
-"portal": "Beacon Hill",
-"url": "https://bhsg.com/jobs/job/a1482642cc_1798561825-bilingual-spanish-front-desk-receptionist-providence-rhode-island/",
-"posted": "2026-12-29",
+"title": "Risk Operations Consultant – II",
+"place": "New York, NY",
+"portal": "Matlen Silver",
+"url": "https://matlensilver.com/job/risk-operations-consultant-ii-61683002/",
+"posted": "2026-12-30",
 "facts": {
 "skills": {
-"Customer service": 1,
-"Data entry": 1
+"Compliance": 1
+},
+"years": 3,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Territory Sales rep. (Dallas and surrounding area)",
+"place": "Plano, TX",
+"portal": "Matlen Silver",
+"url": "https://matlensilver.com/job/territory-sales-rep-dallas-and-surrounding-area-61683708/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Salesforce CRM": 1,
+"Account management": 1,
+"Networking": 1,
+"Customer service": 0.5
+},
+"years": 3,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Insectary Technician. Research Scientist",
+"place": "Dover, DE",
+"portal": "Beacon Hill",
+"url": "https://bhsg.com/jobs/job/545645_1798662677-insectary-technician-research-scientist-dover-delaware/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Data analysis": 1
+},
+"years": 0,
+"degree": 4,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Head of US R&D",
+"place": "Dover, DE",
+"portal": "Beacon Hill",
+"url": "https://bhsg.com/jobs/job/5421254_1798662584-head-of-us-rd-dover-delaware/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Compliance": 1
+},
+"years": 10,
+"degree": 4,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Senior Principal Scientist, Insect Genetics",
+"place": "Dover, DE",
+"portal": "Beacon Hill",
+"url": "https://bhsg.com/jobs/job/4512354_1798662478-senior-principal-scientist-insect-genetics-dover-delaware/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Data analysis": 1
+},
+"years": 0,
+"degree": 4,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Litigation Paralegal – Mass Tort & Complex Litigatuion",
+"place": "Chicago, IL",
+"portal": "Beacon Hill",
+"url": "https://bhsg.com/jobs/job/l01815mmk_1798655902-litigation-paralegal-mass-tort-complex-litigatuion-chicago-illinois/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Compliance": 1
+},
+"years": 3,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Payroll Specialist",
+"place": "Tacoma, WA",
+"portal": "Beacon Hill",
+"url": "https://bhsg.com/jobs/job/1485714_1798655448-payroll-specialist-tacoma-washington/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Payroll": 2
 },
 "years": 0,
 "degree": 0,
@@ -1241,70 +1435,229 @@
 }
 },
 {
-"title": "Accounting Associate",
-"place": "Swedesboro, NJ",
+"title": "Legal Billing Specialist",
+"place": "Chicago, IL",
 "portal": "Beacon Hill",
-"url": "https://bhsg.com/jobs/job/1679939ficckl_1798561078-accounting-associate-swedesboro-new-jersey/",
-"posted": "2026-12-29",
+"url": "https://bhsg.com/jobs/job/f1466489-bar_1798654746-legal-billing-specialist-chicago-illinois/",
+"posted": "2026-12-30",
 "facts": {
 "skills": {
-"Excel": 0.5,
-"Logistics": 0.5,
-"Accounts payable": 0.5,
-"Accounts receivable": 0.5
+"Compliance": 1,
+"Excel": 1
 },
-"years": 2,
+"years": 3,
 "degree": 2,
 "equal": true,
 "flags": []
 }
 },
 {
-"title": "Human Resources Administrator",
-"place": "St. Louis, MO",
+"title": "Legal Billing Specialist",
+"place": "Chicago, IL",
 "portal": "Beacon Hill",
-"url": "https://bhsg.com/jobs/job/f004-sgh_1798560914-human-resources-administrator-st-louis-missouri/",
-"posted": "2026-12-29",
+"url": "https://bhsg.com/jobs/job/f1466489-bar_1798654554-legal-billing-specialist-chicago-illinois/",
+"posted": "2026-12-30",
 "facts": {
 "skills": {
-"Recruiting": 1,
+"Compliance": 1,
 "Excel": 1
 },
-"years": 0,
-"degree": 0,
-"equal": false,
+"years": 3,
+"degree": 2,
+"equal": true,
 "flags": []
 }
 },
 {
-"title": "Litify System Administrator",
-"place": "New York, NY",
+"title": "Senior Billing Specialist",
+"place": "Chicago, IL",
 "portal": "Beacon Hill",
-"url": "https://bhsg.com/jobs/job/1484945_1798560110-litify-system-administrator-new-york-new-york/",
-"posted": "2026-12-29",
+"url": "https://bhsg.com/jobs/job/f1457890-bar_1798654511-senior-billing-specialist-chicago-illinois/",
+"posted": "2026-12-30",
 "facts": {
 "skills": {
-"Salesforce": 1
+"Excel": 0.5
 },
 "years": 0,
-"degree": 0,
+"degree": 2,
 "equal": false,
 "flags": []
 }
 },
 {
-"title": "Assistant Community Manager",
-"place": "Cartersville, GA",
+"title": "Senior Accountant",
+"place": "Arlington, VA",
 "portal": "Beacon Hill",
-"url": "https://bhsg.com/jobs/job/1485456_1798559970-assistant-community-manager-cartersville-georgia/",
-"posted": "2026-12-29",
+"url": "https://bhsg.com/jobs/job/f1921230-ap_1798649172-senior-accountant-arlington-virginia/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"General ledger": 1,
+"Financial reporting": 1,
+"Tax": 1,
+"Compliance": 1,
+"Excel": 0.5
+},
+"years": 0,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Senior Financial Analyst (FP&A) – Hybrid",
+"place": "Wauwatosa, WI",
+"portal": "Beacon Hill",
+"url": "https://bhsg.com/jobs/job/f-1478763-ams_1798648095-senior-financial-analyst-fpa-hybrid-wauwatosa-wisconsin/",
+"posted": "2026-12-30",
 "facts": {
 "skills": {
 "Financial reporting": 1,
-"Accounts payable": 1,
-"Accounts receivable": 1,
+"Forecasting": 1,
+"Budgeting": 1,
+"Financial analysis": 1,
 "Excel": 1,
-"Compliance": 1
+"Power BI": 0.5,
+"Looker": 0.5,
+"Process improvement": 0.5
+},
+"years": 5,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Jr. DevOps Engineer",
+"place": "Grand Rapids, MI",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001vslpeag-jr-devops-engineer-grand-rapids-michigan/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"DevOps": 2,
+"CI/CD": 1,
+"Compliance": 1,
+"Troubleshooting": 1,
+"Cybersecurity": 1,
+"Linux": 1,
+"Networking": 1
+},
+"years": 0,
+"degree": 2,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "Software Engineer",
+"place": "San Diego, CA",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001vpwveac-software-engineer-san-diego-california/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Product management": 1,
+"CI/CD": 1,
+"SQL Server": 1,
+".NET": 1,
+"C#": 1,
+"T-SQL": 1,
+"Jenkins": 1,
+"Git": 1,
+"Troubleshooting": 1,
+"GitHub": 0.5,
+"SQL": 0.5
+},
+"years": 7,
+"degree": 2,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "Mechanical Engineer",
+"place": "San Diego, CA",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001vq1leac-mechanical-engineer-san-diego-california/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"SolidWorks": 1,
+"Risk management": 0.5
+},
+"years": 2,
+"degree": 2,
+"equal": false,
+"flags": [
+"Local candidates only"
+]
+}
+},
+{
+"title": "Product Analyst IV",
+"place": "Charlotte, NC",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001wnfrea4-product-analyst-iv-charlotte-north-carolina/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Business analysis": 1,
+"User stories": 1,
+"Scrum": 1,
+"Requirements gathering": 1,
+"Jira": 1,
+"Agile": 1,
+"Quality assurance": 1,
+"Change management": 1,
+"Six Sigma": 0.5,
+"Data analysis": 1
+},
+"years": 8,
+"degree": 2,
+"equal": false,
+"flags": [
+"May not sponsor visas",
+"W2 only",
+"No corp-to-corp"
+]
+}
+},
+{
+"title": "Senior Incident Responder",
+"place": "Seattle, CA",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001wp2jeag-senior-incident-responder-seattle-california/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Incident response": 1,
+"Splunk": 1,
+"AWS": 1,
+"Azure": 1
+},
+"years": 5,
+"degree": 0,
+"equal": false,
+"flags": [
+"Mentions US citizenship"
+]
+}
+},
+{
+"title": "Fabric Engineer",
+"place": "Atlanta, GA",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001vgmtea4-fabric-engineer-atlanta-georgia/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Power BI": 1,
+"Data modeling": 1,
+"SQL": 1,
+"CI/CD": 1,
+"React": 0.5,
+"Azure": 0.5
 },
 "years": 0,
 "degree": 0,
@@ -1313,18 +1666,230 @@
 }
 },
 {
-"title": "Administrative Assistant",
-"place": "Lee's Summit, MO",
-"portal": "Beacon Hill",
-"url": "https://bhsg.com/jobs/job/1477755_1798559859-administrative-assistant-lees-summit-missouri/",
-"posted": "2026-12-29",
+"title": "Product Owner IV (Sr. Product Analyst)",
+"place": "Charlotte, NC",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001vit7eao-product-owner-iv-sr-product-analyst-charlotte-north-carolina/",
+"posted": "2026-12-30",
 "facts": {
 "skills": {
-"Accounts payable": 1,
-"Accounts receivable": 1,
-"Data entry": 1,
+"UX design": 1,
+"Agile": 1,
+"Change management": 1,
+"Business analysis": 1,
+"Power BI": 1,
+"ServiceNow": 1,
+"SQL": 1,
+"Data analysis": 1
+},
+"years": 8,
+"degree": 2,
+"equal": false,
+"flags": [
+"May not sponsor visas",
+"W2 only",
+"No corp-to-corp"
+]
+}
+},
+{
+"title": "Senior .NET Core Developer",
+"place": "Louisville, KY",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001u5jrea0-senior-net-core-developer-louisville-kentucky/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+".NET": 2,
+"C#": 1,
+"REST": 1,
+"Troubleshooting": 1,
+"CI/CD": 1,
+"Test automation": 1,
+"Prompt engineering": 1,
+"GitHub": 1,
+"SAFe": 1,
+"Agile": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Helpdesk Specialist",
+"place": "Wyoming, MI",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001rxglea0-helpdesk-specialist-wyoming-michigan/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Help desk": 2,
+"Customer service": 1,
+"Troubleshooting": 1,
+"Technical support": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Security & Audit Lead",
+"place": "Englewood Cliffs, NJ",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001s4mteas-security-audit-lead-englewood-cliffs-new-jersey/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"IAM": 1,
+"SAP": 1,
+"SAP S/4HANA": 1,
+"UAT": 1,
+"Workday": 1,
+"Cybersecurity": 0.5
+},
+"years": 7,
+"degree": 2,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "Principal Software Engineer",
+"place": "Charlotte, NC",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001stijeak-principal-software-engineer-charlotte-north-carolina/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"React Native": 1,
+"Node.js": 1,
+"React": 1,
+"JavaScript": 1,
+"TypeScript": 1,
+"Microservices": 1,
+"Accessibility": 1,
+"DevOps": 1,
+"CI/CD": 1,
+"Test automation": 1,
+"REST": 1,
+"Agile": 1,
+"LLM": 0.5,
+"Generative AI": 0.5,
+"AWS": 0.5,
+"Azure": 0.5,
+"Docker": 0.5,
+"Kubernetes": 0.5
+},
+"years": 8,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "GIS Analyst",
+"place": "Atlanta, GA",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001dgg5eao-gis-analyst-atlanta-georgia/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Technical support": 1,
+"Data analysis": 1,
+"Process improvement": 1,
+"Python": 1,
+"SQL": 1,
+"VBA": 1,
+"AutoCAD": 1,
+"SharePoint": 1,
+"Visio": 1,
+"Excel": 1
+},
+"years": 3,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "GS – Data Science Pod",
+"place": "Indianapolis, IN",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001cuwpea4-gs-data-science-pod-indianapolis-indiana/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Compliance": 1,
+"Python": 1,
+"AWS": 1,
+"GitHub": 1,
+"CI/CD": 1,
+"GitLab": 1,
+"Jenkins": 1,
+"Cybersecurity": 1,
+"Azure": 1,
+"Technical support": 1,
+"S3": 1,
+"Active Directory": 1,
+"ServiceNow": 1,
+"Kubernetes": 1,
+"Jira": 1,
+"DevOps": 1,
+"SRE": 1,
+"Networking": 1,
+"IAM": 1,
+"Bash": 1,
+"Docker": 1,
+"Vulnerability management": 1,
+"Change management": 1,
+"Terraform": 0.5,
+"CloudFormation": 0.5,
+"Splunk": 0.5,
+"Datadog": 0.5,
+"Grafana": 0.5
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Spec 1, Marketing Communication & Digital Marketing",
+"place": "Irvine, CA",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214319/spec-1-marketing-communication-digital-marketing/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Salesforce": 1,
 "Excel": 1,
-"Customer service": 1
+"Microsoft 365": 1,
+"Generative AI": 0.5
+},
+"years": 1,
+"degree": 2,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "Business Analyst I",
+"place": "Salt Lake City, UT",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214318/business-analyst-i/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Business analysis": 2,
+"Requirements gathering": 1,
+"Process improvement": 1,
+"Data analysis": 1,
+"Change management": 0.5
 },
 "years": 0,
 "degree": 0,
@@ -1333,34 +1898,74 @@
 }
 },
 {
-"title": "Medical Receptionist",
-"place": "Bowie, MD",
-"portal": "Beacon Hill",
-"url": "https://bhsg.com/jobs/job/nhc-1483577_1798554941-medical-receptionist-bowie-maryland/",
-"posted": "2026-12-29",
+"title": "Field Engineer 4",
+"place": "Southfield, MI",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214309/field-engineer-4/",
+"posted": "2026-12-30",
 "facts": {
 "skills": {
-"Customer service": 1,
-"EHR": 1,
-"HIPAA": 1,
-"Compliance": 1
+"Troubleshooting": 1,
+"Customer service": 1
 },
 "years": 1,
 "degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Supply Center Specialist",
+"place": "Cincinnati, OH",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214308/supply-center-specialist/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Inventory management": 1,
+"Procurement": 1,
+"Customer service": 1
+},
+"years": 1,
+"degree": 2,
 "equal": true,
 "flags": []
 }
 },
 {
-"title": "Data Administration",
-"place": "Eagan, MN",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001rprneaw-data-administration-eagan-minnesota/",
-"posted": "2026-12-29",
+"title": "Lead UX/UI Designer in Pittsburgh, Pennsylvania, for our Direct client",
+"place": "Pittsburgh, PA",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214307/lead-ux-ui-designer-in-pittsburgh-pennsylvania-for-our-direct-client/",
+"posted": "2026-12-30",
 "facts": {
 "skills": {
-"IAM": 1,
-"Requirements gathering": 1
+"UX design": 1,
+"Figma": 1,
+"Jira": 1,
+"Confluence": 1,
+"SharePoint": 1,
+"SAFe": 1,
+"Compliance": 1
+},
+"years": 0,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Tech 2, Quality Assurance",
+"place": "El Paso, TX",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214306/tech-2-quality-assurance/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Compliance": 1,
+"Quality assurance": 2,
+"Excel": 1,
+"Process improvement": 1
 },
 "years": 2,
 "degree": 0,
@@ -1369,30 +1974,1374 @@
 }
 },
 {
-"title": "Software Engineer – Enterprise Architecture",
-"place": "Charlotte, NC",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001ugxvea0-software-engineer-enterprise-architecture-charlotte-north-carolina/",
-"posted": "2026-12-29",
+"title": "Stores Attendant-B in Findley, OH, for our Direct client",
+"place": "Findley, OH",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214305/stores-attendant-b-in-findley-oh-for-our-direct-client/",
+"posted": "2026-12-30",
 "facts": {
 "skills": {
-"Requirements gathering": 1,
-"AWS": 1,
-"CI/CD": 1,
-"Troubleshooting": 1,
-"Python": 0.5,
-"Node.js": 0.5,
-"Agile": 1,
+"Inventory management": 1,
+"Excel": 1,
+"SAFe": 1,
+"Logistics": 0.5,
+"Compliance": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Tech 2, Microbiology Development",
+"place": "Franklin Lakes, NJ",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214303/tech-2-microbiology-development/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Compliance": 1
+},
+"years": 1,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "IT Deployment Technician",
+"place": "Merrifield, VA",
+"portal": "INSPYR Solutions",
+"url": "https://www.inspyrsolutions.com/job/26-161230-it-deployment-technician-merrifield-va/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": [
+"Mentions US citizenship"
+]
+}
+},
+{
+"title": "Contractor – Marketing & Communications",
+"place": "Merrifield, VA",
+"portal": "INSPYR Solutions",
+"url": "https://www.inspyrsolutions.com/job/26-161227-contractor-marketing-communications-merrifield-va/",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Change management": 1,
 "Compliance": 1,
-"OAuth": 0.5
+"UAT": 1
 },
 "years": 0,
 "degree": 0,
 "equal": false,
 "flags": [
-"May not sponsor visas",
-"W2 only"
+"Mentions US citizenship"
 ]
+}
+},
+{
+"title": "Solution Architect Adobe Analytics",
+"place": "Wilmington, DE",
+"portal": "Compunnel",
+"url": "https://staffline.compunnel.com/Support/UploadResume?JobId=OzCjAvSFv%2bRHNgiVjfqR2w%3d%3d&Source=4414&EntityGroup=2321",
+"posted": "2026-12-30",
+"facts": null
+},
+{
+"title": "Lead Software Test Engineer",
+"place": "Aliso Viejo, CA",
+"portal": "Compunnel",
+"url": "https://staffline.compunnel.com/Support/UploadResume?JobId=OK0nRv4csmruF1WadZR8zQ%3d%3d&Source=4414&EntityGroup=2321",
+"posted": "2026-12-30",
+"facts": null
+},
+{
+"title": "Fullstack Technical Lead",
+"place": "Des Plaines, IL",
+"portal": "Compunnel",
+"url": "https://staffline.compunnel.com/Support/UploadResume?JobId=CwXRWE9GgjRwnU2FdOp4Xg%3d%3d&Source=4414&EntityGroup=2321",
+"posted": "2026-12-30",
+"facts": null
+},
+{
+"title": "Senior Software Engineer .NET Full Stack",
+"place": "Florham Park, NJ",
+"portal": "Compunnel",
+"url": "https://staffline.compunnel.com/Support/UploadResume?JobId=Kn5D6HppASnqrT4uTxfhEA%3d%3d&Source=4414&EntityGroup=2321",
+"posted": "2026-12-30",
+"facts": null
+},
+{
+"title": "Senior Refrigeration Engineer",
+"place": "",
+"portal": "Yoh",
+"url": "https://jobs.yoh.com/job-details/senior-refrigeration-engineer-in-engineering-jobs-1847255",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Compliance": 1,
+"Test automation": 0.5,
+"Lean": 0.5,
+"SAFe": 0.5,
+"Recruiting": 0.5
+},
+"years": 5,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Semiconductor Equipment Engineer Needed For Hire!",
+"place": "",
+"portal": "Yoh",
+"url": "https://jobs.yoh.com/job-details/semiconductor-equipment-engineer-needed-for-hire-in-manufacturing-production-jobs-1847249",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"SAFe": 1,
+"Troubleshooting": 1,
+"Recruiting": 0.5
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Payroll Administrator",
+"place": "",
+"portal": "Yoh",
+"url": "https://jobs.yoh.com/job-details/payroll-administrator-in-adminhraccountingfinance-jobs-1847236",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Payroll": 2,
+"Excel": 1,
+"Compliance": 1,
+"Workday": 1,
+"SAFe": 0.5,
+"Recruiting": 0.5
+},
+"years": 4,
+"degree": 0,
+"equal": false,
+"flags": [
+"Mentions US citizenship"
+]
+}
+},
+{
+"title": "Payroll Administrator",
+"place": "",
+"portal": "Yoh",
+"url": "https://jobs.yoh.com/job-details/payroll-administrator-in-adminhraccountingfinance-jobs-1847227",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Payroll": 2,
+"Excel": 1,
+"Compliance": 1,
+"Workday": 1,
+"SAFe": 0.5,
+"Recruiting": 0.5
+},
+"years": 4,
+"degree": 0,
+"equal": false,
+"flags": [
+"Mentions US citizenship"
+]
+}
+},
+{
+"title": "QC Specialist (Antibody Discovery)",
+"place": "",
+"portal": "Yoh",
+"url": "https://jobs.yoh.com/job-details/qc-specialist-antibody-discovery-in-life-science-jobs-1847225",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Compliance": 1,
+"Troubleshooting": 1,
+"GMP": 1,
+"SAFe": 0.5,
+"Recruiting": 0.5
+},
+"years": 5,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Manufacturing Assemblers, Technicians & Material Handlers",
+"place": "",
+"portal": "Yoh",
+"url": "https://jobs.yoh.com/job-details/manufacturing-assemblers-technicians-material-handlers-in-manufacturing-production-jobs-1847125",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"SAFe": 1,
+"Recruiting": 0.5
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": [
+"Mentions US citizenship"
+]
+}
+},
+{
+"title": "Electronic/Electro-Mechanical Assembler",
+"place": "",
+"portal": "Yoh",
+"url": "https://jobs.yoh.com/job-details/electronicelectro-mechanical-assembler-in-manufacturing-production-jobs-1847047",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"SAFe": 0.5,
+"Recruiting": 0.5
+},
+"years": 4,
+"degree": 1,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "Interpreter Services Coordinator",
+"place": "",
+"portal": "Yoh",
+"url": "https://jobs.yoh.com/job-details/interpreter-services-coordinator-in-healthcare-jobs-1847014",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Customer service": 1,
+"Excel": 1,
+"SAFe": 0.5,
+"Recruiting": 0.5
+},
+"years": 0,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Interpreter Services Coordinator",
+"place": "",
+"portal": "Yoh",
+"url": "https://jobs.yoh.com/job-details/interpreter-services-coordinator-in-healthcare-jobs-1847013",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Customer service": 1,
+"Excel": 1,
+"SAFe": 0.5,
+"Recruiting": 0.5
+},
+"years": 0,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Nurse Practitioner - Corporate Health",
+"place": "",
+"portal": "Yoh",
+"url": "https://jobs.yoh.com/job-details/nurse-practitioner-corporate-health-in-healthcare-jobs-1847011",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"EHR": 1,
+"SAFe": 0.5,
+"Recruiting": 0.5
+},
+"years": 2,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Semiconductor Manufacturing Tech ($1,000 Sign On Bonus)",
+"place": "",
+"portal": "Yoh",
+"url": "https://jobs.yoh.com/job-details/semiconductor-manufacturing-tech-1000-sign-on-bonus-in-manufacturing-production-jobs-1847008",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Troubleshooting": 1,
+"SAFe": 1,
+"Recruiting": 0.5
+},
+"years": 4,
+"degree": 1,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Engineering Electro-Mech Tech $1,000 Sign-On Bonus",
+"place": "",
+"portal": "Yoh",
+"url": "https://jobs.yoh.com/job-details/engineering-electro-mech-tech-1000-sign-on-bonus-in-manufacturing-production-jobs-1847007",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Troubleshooting": 1,
+"SAFe": 0.5,
+"Recruiting": 0.5
+},
+"years": 2,
+"degree": 1,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "Materials Coordinator - Tampa/Wed-Sat. (7AM-6PM).",
+"place": "",
+"portal": "Yoh",
+"url": "https://jobs.yoh.com/job-details/materials-coordinator-tampawed-sat-7am-6pm-in-engineering-jobs-1846875",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"SAP": 1,
+"Compliance": 1,
+"SAFe": 1,
+"Data entry": 1,
+"Excel": 1,
+"Supply chain": 1,
+"Recruiting": 0.5
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Data Center Technician III- India",
+"place": "",
+"portal": "Yoh",
+"url": "https://jobs.yoh.com/job-details/data-center-technician-iii-india-in-engineering-jobs-1846870",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Change management": 1,
+"Troubleshooting": 1,
+"Ansible": 1,
+"Linux": 1,
+"GitHub": 1,
+"ITIL": 0.5,
+"DNS": 0.5,
+"Jira": 0.5,
+"Networking": 0.5,
+"Cisco": 0.5,
+"SAFe": 0.5,
+"Recruiting": 0.5
+},
+"years": 3,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Materials Coordinator - New Orleans/AM (Mon-Fri, 7AM-4PM Shift).",
+"place": "",
+"portal": "Yoh",
+"url": "https://jobs.yoh.com/job-details/materials-coordinator-new-orleansam-mon-fri-7am-4pm-shift-in-engineering-jobs-1846869",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"SAP": 1,
+"Compliance": 1,
+"SAFe": 1,
+"Data entry": 1,
+"Excel": 1,
+"Supply chain": 1,
+"Recruiting": 0.5
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Project Manager",
+"place": "AUSTIN, TX",
+"portal": "Motion Recruitment",
+"url": "https://motionrecruitment.com/tech-jobs/austin/contract/project-manager/897234",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Customer service": 1,
+"Scrum": 1,
+"Waterfall": 1,
+"Project management": 1,
+"Agile": 1,
+"PMP": 1,
+"Process improvement": 1,
+"Lean": 1
+},
+"years": 15,
+"degree": 2,
+"equal": false,
+"flags": [
+"Mentions US citizenship"
+]
+}
+},
+{
+"title": "US_Order Fulfillment Specialist I_CO",
+"place": "Indianapolis, IN",
+"portal": "Motion Recruitment",
+"url": "https://motionrecruitment.com/tech-jobs/indianapolis/contract/us_order-fulfillment-specialist-i_co/897233",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Logistics": 1,
+"Process improvement": 1,
+"Troubleshooting": 1,
+"Customer service": 1,
+"Salesforce": 0.5,
+"SAP": 0.5
+},
+"years": 3,
+"degree": 1,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Digital Systems Specialist / Contract / Hybrid / Chicago, IL",
+"place": "Chicago, IL",
+"portal": "Motion Recruitment",
+"url": "https://motionrecruitment.com/tech-jobs/chicago/contract/digital-systems-specialist-contract-hybrid-chicago-il/897227",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Quality assurance": 1,
+"GDPR": 1,
+"HTML": 1,
+"CSS": 1
+},
+"years": 2,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Sterilization Technician/Onsite/Houston/Contract",
+"place": "Houston, TX",
+"portal": "Motion Recruitment",
+"url": "https://motionrecruitment.com/tech-jobs/houston/contract/sterilization-technician-onsite-houston-contract/897223",
+"posted": "2026-12-30",
+"facts": {
+"skills": {
+"Compliance": 1
+},
+"years": 0,
+"degree": 2,
+"equal": false,
+"flags": [
+"May not sponsor visas"
+]
+}
+},
+{
+"title": "Facilities Technician",
+"place": "Cary, IL",
+"portal": "Matlen Silver",
+"url": "https://matlensilver.com/job/facilities-technician-61679720/",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Compliance": 1,
+"Troubleshooting": 1
+},
+"years": 2,
+"degree": 0,
+"equal": true,
+"flags": [
+"No corp-to-corp"
+]
+}
+},
+{
+"title": "DevOps / SRE Engineer – IAM (PingAM / ForgeRock)",
+"place": "Roseland, NJ",
+"portal": "Matlen Silver",
+"url": "https://matlensilver.com/job/devops-sre-engineer-iam-pingam-forgerock-61679769/",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"DevOps": 2,
+"SRE": 2,
+"IAM": 2,
+"Troubleshooting": 1,
+"Terraform": 1,
+"Ansible": 1,
+"Linux": 1,
+"AWS": 1,
+"Jenkins": 1,
+"Kubernetes": 1,
+"Azure": 1,
+"CI/CD": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "DevOps Engineeer",
+"place": "Berkeley Heights, NJ",
+"portal": "Matlen Silver",
+"url": "https://matlensilver.com/job/devops-engineeer-61679808/",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"DevOps": 2,
+"Azure": 1,
+"IAM": 1,
+"Terraform": 1,
+"Ansible": 1,
+"CI/CD": 1,
+"Azure DevOps": 1,
+"GitLab": 1,
+"WebLogic": 1,
+"Linux": 1,
+"Agile": 1
+},
+"years": 5,
+"degree": 2,
+"equal": false,
+"flags": [
+"No corp-to-corp"
+]
+}
+},
+{
+"title": "Family Nurse Practitioner",
+"place": "Syracuse, NY",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/family-nurse-practitioner-syracuse-ny-us?id=W3GEXT-65055",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 1,
+"degree": 3,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Medical Coordinator – Personal Injury",
+"place": "Boca Raton, FL",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/medical-coordinator-%E2%80%93-personal-injury-boca-raton-fl-us?id=W3GEXT-65657",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Senior Electrical Engineer",
+"place": "Houston, TX",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/senior-electrical-engineer-houston-tx-us?id=W3GEXT-65829",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Resident Inspector (Construction)",
+"place": "New Orleans, LA",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/resident-inspector-(construction)-new-orleans-la-us?id=W3GEXT-65315",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Compliance": 0.5
+},
+"years": 0,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Attorney",
+"place": "Scottsdale, AZ",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/attorney-scottsdale-az-us?id=W3GEXT-65445",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Excel": 0.5
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Associate Attorney",
+"place": "Jacksonville, FL",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/associate-attorney-jacksonville-fl-us?id=W3GEXT-65474",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 2,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Commercial Litigation Paralegal",
+"place": "Houston, TX",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/commercial-litigation-paralegal-houston-tx-us?id=W3GEXT-65606",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Probate Paralegal",
+"place": "West Palm Beach, FL",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/probate-paralegal-west-palm-beach-fl-us?id=W3GEXT-65743",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Tax": 0.5
+},
+"years": 5,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Manual Machinist / Lathe Operator",
+"place": "Akron, OH",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/manual-machinist-/-lathe-operator-akron-oh-us?id=W3GEXT-65718",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"SAFe": 0.5
+},
+"years": 3,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Associate Attorney",
+"place": "Philadelphia, PA",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/associate-attorney-philadelphia-pa-us?id=W3GEXT-65148",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 2,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Call Center Representative",
+"place": "",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/call-center-representative-new-york,-ny-us?id=W3GEXT-65851",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Customer service": 0.5
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Senior Associate / Lateral Partner",
+"place": "Sandy, UT",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/senior-associate-/-lateral-partner-sandy-ut-us?id=W3GEXT-64652",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 5,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Probate & Estate Planning Paralegal",
+"place": "Valencia, CA",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/probate-&-estate-planning-paralegal-valencia-ca-us?id=W3GEXT-65325",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 3,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Associate Attorney",
+"place": "Skowhegan, ME",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/associate-attorney-skowhegan-me-us?id=W3GEXT-65380",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Associate Attorney",
+"place": "Virginia Beach, VA",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/associate-attorney-virginia-beach-va-us?id=W3GEXT-65053",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 3,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Personal Injury Paralegal",
+"place": "North Bergen, NJ",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/personal-injury-paralegal-north-bergen-nj-us?id=W3GEXT-65465",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 5,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Insurance Coverage Litigation Associate",
+"place": "New York, NY",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/insurance-coverage-litigation-associate-new-york-ny-us?id=W3GEXT-65857",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 3,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Associate Attorney",
+"place": "Norcross, GA",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/associate-attorney-norcross-ga-us?id=W3GEXT-64071",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Medical Malpractice Litigation Attorney",
+"place": "Tampa, FL",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/medical-malpractice-litigation-attorney-tampa-fl-us?id=W3GEXT-63337",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 3,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Associate Attorney",
+"place": "Traverse City, MI",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/associate-attorney-traverse-city-mi-us?id=W3GEXT-64716",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Real Estate Attorney",
+"place": "Des Moines, IA",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/real-estate-attorney-des-moines-ia-us?id=W3GEXT-64743",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 5,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Senior Counsel",
+"place": "Tampa, FL",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/senior-counsel-tampa-fl-us?id=W3GEXT-65856",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Compliance": 0.5
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Complex Civil Litigation Attorney",
+"place": "Orlando, FL",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/complex-civil-litigation-attorney-orlando-fl-us?id=W3GEXT-65639",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 7,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Legal Assistant",
+"place": "Seattle, WA",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/legal-assistant-seattle-wa-us?id=W3GEXT-63422",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Compliance": 1
+},
+"years": 2,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Legal Assistant Paralegal",
+"place": "Bay Minette, AL",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/legal-assistant-paralegal-bay-minette-al-us?id=W3GEXT-65658",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Litigation Paralegal",
+"place": "Hartford County, CT",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/litigation-paralegal-hartford-county-ct-us?id=W3GEXT-65541",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Excel": 0.5,
+"Compliance": 0.5
+},
+"years": 4,
+"degree": 0,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "CNC Programmer",
+"place": "Waterford, PA",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/cnc-programmer-waterford-pa-us?id=W3GEXT-64332",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 5,
+"degree": 0,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "Associate Attorney",
+"place": "Port Chester, NY",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/associate-attorney-port-chester-ny-us?id=W3GEXT-65558",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 3,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Trusts and Estates Paralegal",
+"place": "Sherman, TX",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/trusts-and-estates-paralegal-sherman-tx-us?id=W3GEXT-65571",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Excel": 0.5
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Attorney",
+"place": "New Haven, CT",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/attorney-new-haven-ct-us?id=W3GEXT-65714",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 3,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Bilingual Staff Attorney",
+"place": "Albuquerque, NM",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/bilingual-staff-attorney-albuquerque-nm-us?id=W3GEXT-65608",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 1,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Sr. Litigation Paralegal - Trial Technology & eDiscovery",
+"place": "Irvine, CA",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/sr.-litigation-paralegal-trial-technology-&-ediscovery-irvine-ca-us?id=W3GEXT-65855",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 7,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Director of Business Development",
+"place": "Santa Clara, CA",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/director-of-business-development-santa-clara-ca-us?id=W3GEXT-65854",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Supply chain": 1,
+"Program management": 1
+},
+"years": 10,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Post-Frame Structural Engineer (PE)",
+"place": "Missouri Valley, IA",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/postframe-structural-engineer-(pe)-missouri-valley-ia-us?id=W3GEXT-65411",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"SAFe": 0.5,
+"Compliance": 0.5
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Sr. Financial Controller/CFO",
+"place": "",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/sr.-financial-controller/cfo-saint-george,-ut-us?id=W3GEXT-63539",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"QuickBooks": 1,
+"Financial analysis": 1,
+"Tax": 1,
+"Financial reporting": 1,
+"Compliance": 1,
+"Accounts receivable": 1,
+"Payroll": 1,
+"Forecasting": 1,
+"Accounts payable": 1
+},
+"years": 0,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Electrical Engineer II/III",
+"place": "Fort Walton Beach, FL",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/electrical-engineer-ii/iii-fort-walton-beach-fl-us?id=W3GEXT-65853",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"SolidWorks": 0.5
+},
+"years": 10,
+"degree": 3,
+"equal": true,
+"flags": [
+"Mentions a security clearance"
+]
+}
+},
+{
+"title": "Board Certified Behavior Analyst",
+"place": "Waldorf, MD",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/board-certified-behavior-analyst-waldorf-md-us?id=W3GEXT-57360",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Compliance": 0.5
+},
+"years": 0,
+"degree": 3,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "2nd Shift Industrial Maintenance Technician",
+"place": "Louisville, KY",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/2nd-shift-industrial-maintenance-technician-louisville-ky-us?id=W3GEXT-60803",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Troubleshooting": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "CNC Machinist / Setup Machinist",
+"place": "Waterloo, WI",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/cnc-machinist-/-setup-machinist-waterloo-wi-us?id=W3GEXT-64290",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Troubleshooting": 0.5
+},
+"years": 4,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "CNC Machinist / Setup Machinist",
+"place": "Waterloo, WI",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/cnc-machinist-/-setup-machinist-waterloo-wi-us?id=W3GEXT-64289",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Troubleshooting": 0.5
+},
+"years": 4,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Field Service Engineer",
+"place": "Milwaukee, WI",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/field-service-engineer-milwaukee-wi-us?id=W3GEXT-65804",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Technical support": 0.5,
+"Customer service": 0.5,
+"Troubleshooting": 0.5
+},
+"years": 0,
+"degree": 0,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "Board Certified Behavior Analyst (BCBA)",
+"place": "Phoenix, AZ",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/board-certified-behavior-analyst-(bcba)-phoenix-az-us?id=W3GEXT-61907",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"SSIS": 0.5
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "International Import Coordinator – Air & Ocean Freight",
+"place": "Fairfax, VA",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/international-import-coordinator-%E2%80%93-air-&-ocean-freight-fairfax-va-us?id=W3GEXT-65852",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Logistics": 0.5,
+"Compliance": 0.5,
+"Accounts receivable": 0.5,
+"Supply chain": 0.5,
+"Excel": 0.5
+},
+"years": 5,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Experienced Tax Preparer / Accounting Specialist",
+"place": "Sun Prairie, WI",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/experienced-tax-preparer-/-accounting-specialist-sun-prairie-wi-us?id=W3GEXT-65530",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"QuickBooks": 0.5,
+"Payroll": 0.5,
+"Tax": 2,
+"Customer service": 0.5
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Pharmacy Clinical Specialist – Women & Children",
+"place": "Naples, FL",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/pharmacy-clinical-specialist-%E2%80%93-women-&-children-naples-fl-us?id=W3GEXT-65850",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 2,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Paralegal",
+"place": "New York, NY",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/paralegal-new-york-ny-us?id=W3GEXT-65849",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 1,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Principal Radar Architect",
+"place": "Huntsville, AL",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/principal-radar-architect-huntsville-al-us?id=W3GEXT-64990",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"C++": 0.5,
+"Program management": 0.5,
+"Compliance": 0.5
+},
+"years": 15,
+"degree": 2,
+"equal": false,
+"flags": [
+"Mentions US citizenship",
+"Mentions a security clearance"
+]
+}
+},
+{
+"title": "Labor & Employment Attorney",
+"place": "Fresno, CA",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/labor-&-employment-attorney-fresno-ca-us?id=W3GEXT-64534",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Risk management": 1
+},
+"years": 3,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Senior Water Law Attorney",
+"place": "Salt Lake City, UT",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/senior-water-law-attorney-salt-lake-city-ut-us?id=W3GEXT-65662",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Compliance": 0.5
+},
+"years": 10,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Pre-Lit Attorney",
+"place": "Nashville, TN",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/prelit-attorney-nashville-tn-us?id=W3GEXT-65275",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Customer service": 0.5
+},
+"years": 2,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Associate Attorney",
+"place": "Wichita, KS",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/associate-attorney-wichita-ks-us?id=W3GEXT-65298",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Tax": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Periodontist",
+"place": "Augusta, GA",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/periodontist-augusta-ga-us?id=W3GEXT-65697",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
 }
 },
 {
@@ -1414,24 +3363,6 @@
 "Risk management": 1,
 "Stakeholder management": 1,
 "Supply chain": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "UI & Workflow Architect",
-"place": "Newton, MA",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001uxctea4-ui-workflow-architect-newton-massachusetts/",
-"posted": "2026-12-29",
-"facts": {
-"skills": {
-"UX design": 1,
-"Accessibility": 1,
-"Quality assurance": 1
 },
 "years": 0,
 "degree": 0,
@@ -1486,71 +3417,18 @@
 }
 },
 {
-"title": "Program Manager",
-"place": "Green Bay, WI",
+"title": "UI & Workflow Architect",
+"place": "Newton, MA",
 "portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001taaneak-program-manager-green-bay-wisconsin/",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001uxctea4-ui-workflow-architect-newton-massachusetts/",
 "posted": "2026-12-29",
 "facts": {
 "skills": {
-"Cybersecurity": 1,
-"ServiceNow": 1,
-"Project management": 1
-},
-"years": 8,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Senior Software Engineer – AI Platform Reliability",
-"place": "Charlotte, NC",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001sagneao-senior-software-engineer-ai-platform-reliability-charlotte-north-carolina/",
-"posted": "2026-12-29",
-"facts": {
-"skills": {
-"SRE": 1,
-"React": 1,
-"AWS": 1,
-"DevOps": 1,
-"Incident response": 1,
-"Python": 1,
-"Node.js": 1,
-"Terraform": 1,
-"Dynatrace": 1,
-"Datadog": 1,
-"Splunk": 1,
-"CI/CD": 1,
-"LangChain": 0.5,
-"Salesforce": 0.5
+"UX design": 1,
+"Accessibility": 1,
+"Quality assurance": 1
 },
 "years": 0,
-"degree": 0,
-"equal": false,
-"flags": [
-"May not sponsor visas",
-"W2 only"
-]
-}
-},
-{
-"title": "Senior Project Manager",
-"place": "New Brunswick, NJ",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001dtbveaw-senior-project-manager-new-brunswick-new-jersey/",
-"posted": "2026-12-29",
-"facts": {
-"skills": {
-"Project management": 1,
-"Procurement": 1,
-"Compliance": 1,
-"Risk management": 1,
-"Forecasting": 1,
-"Excel": 1
-},
-"years": 10,
 "degree": 0,
 "equal": false,
 "flags": []
@@ -1691,19 +3569,82 @@
 }
 },
 {
-"title": "Senior Transmission Engineer",
-"place": "Maitland, FL",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv0000019wkreae-senior-transmission-engineer-maitland-florida/",
+"title": "Operator 1, Forklift",
+"place": "Four Oaks, NC",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214300/operator-1-forklift/",
 "posted": "2026-12-29",
 "facts": {
 "skills": {
-"Compliance": 1,
-"Revit": 1,
-"AutoCAD": 1
+"Compliance": 1
 },
-"years": 7,
-"degree": 2,
+"years": 0,
+"degree": 0,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "Field Engineer 4",
+"place": "Kansas City, MO",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214298/field-engineer-4/",
+"posted": "2026-12-29",
+"facts": {
+"skills": {},
+"years": 1,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Distribution Associate",
+"place": "Madison, GA",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214297/distribution-associate/",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"SAFe": 1
+},
+"years": 5,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Warehouse Worker 2",
+"place": "Hanover Park, IL",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214295/warehouse-worker-2/",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"SAFe": 1,
+"Logistics": 1
+},
+"years": 1,
+"degree": 0,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "Administrative Services Assistant",
+"place": "Nashville, TN",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214292/administrative-services-assistant/",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Excel": 0.5,
+"SharePoint": 0.5,
+"Photoshop": 0.5
+},
+"years": 0,
+"degree": 1,
 "equal": false,
 "flags": []
 }
@@ -1723,6 +3664,52 @@
 "degree": 0,
 "equal": true,
 "flags": []
+}
+},
+{
+"title": "Network Engineer IV",
+"place": "Kuna, ID",
+"portal": "INSPYR Solutions",
+"url": "https://www.inspyrsolutions.com/job/26-161217-network-engineer-iv-kuna-id/",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Logistics": 1,
+"Networking": 1,
+"Requirements gathering": 1,
+"Forecasting": 0.5,
+"PMP": 0.5,
+"Agile": 0.5
+},
+"years": 8,
+"degree": 0,
+"equal": true,
+"flags": [
+"Mentions US citizenship"
+]
+}
+},
+{
+"title": "Senior Organizational Change Manager Specialist P3",
+"place": "Burbank, CA",
+"portal": "INSPYR Solutions",
+"url": "https://www.inspyrsolutions.com/job/26-161216-senior-organizational-change-manager-specialist-p3-burbank-ca/",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Compliance": 1,
+"Cybersecurity": 1,
+"Change management": 1,
+"Project management": 1,
+"Power BI": 1,
+"PMP": 1
+},
+"years": 6,
+"degree": 0,
+"equal": true,
+"flags": [
+"Mentions US citizenship"
+]
 }
 },
 {
@@ -1748,6 +3735,22 @@
 }
 },
 {
+"title": "Software Developer Engineer Test",
+"place": "Austin, TX",
+"portal": "Compunnel",
+"url": "https://staffline.compunnel.com/Support/UploadResume?JobId=K45NlTlUNwOrGTeY5O4egw%3d%3d&Source=4414&EntityGroup=2321",
+"posted": "2026-12-29",
+"facts": null
+},
+{
+"title": "Principal Automation Architect",
+"place": "Atlanta, GA",
+"portal": "Compunnel",
+"url": "https://staffline.compunnel.com/Support/UploadResume?JobId=G8%2bEGA6%2bE62u3T2Xvs7qlg%3d%3d&Source=4414&EntityGroup=2321",
+"posted": "2026-12-29",
+"facts": null
+},
+{
 "title": "Databricks Administrator",
 "place": "Austin, TX",
 "portal": "Compunnel",
@@ -1764,10 +3767,30 @@
 "facts": null
 },
 {
-"title": "Product Engineer / Contract / Onsite / Houston, TX",
+"title": "IT Helpdesk Support Technician",
+"place": "Mount Prospect, IL",
+"portal": "Motion Recruitment",
+"url": "https://motionrecruitment.com/tech-jobs/mount-prospect/contract/it-helpdesk-support-technician/897220",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"Help desk": 2,
+"Troubleshooting": 1,
+"Networking": 1,
+"Technical support": 1,
+"Customer service": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Med Device Product Engineer / Contract / Onsite / Houston, TX",
 "place": "Houston, TX",
 "portal": "Motion Recruitment",
-"url": "https://motionrecruitment.com/tech-jobs/houston/contract/product-engineer-contract-onsite-houston-tx/897195",
+"url": "https://motionrecruitment.com/tech-jobs/houston/contract/med-device-product-engineer-contract-onsite-houston-tx/897195",
 "posted": "2026-12-29",
 "facts": {
 "skills": {},
@@ -1792,6 +3815,65 @@
 "Procurement": 0.5
 },
 "years": 1,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Senior Software Platform Engineer - MLOps/Distributed Systems - Cambridge, MA",
+"place": "Cambridge, MA",
+"portal": "Motion Recruitment",
+"url": "https://motionrecruitment.com/tech-jobs/cambridge/direct-hire/senior-software-platform-engineer-mlops-distributed-systems-cambridge-ma/897214",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"MLOps": 2,
+"Machine learning": 1,
+"LLM": 1,
+"Python": 1,
+"TypeScript": 1,
+"RAG": 1,
+"Databricks": 1,
+"REST": 1,
+"Docker": 1,
+"AWS": 1,
+"CloudFormation": 1,
+"CI/CD": 1,
+"Regression testing": 1,
+"Compliance": 1
+},
+"years": 7,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Staff Software Platform Engineer - MLOps/Distributed Systems - Cambridge, MA",
+"place": "Cambridge, MA",
+"portal": "Motion Recruitment",
+"url": "https://motionrecruitment.com/tech-jobs/cambridge/direct-hire/staff-software-platform-engineer-mlops-distributed-systems-cambridge-ma/897213",
+"posted": "2026-12-29",
+"facts": {
+"skills": {
+"MLOps": 2,
+"LLM": 1,
+"Machine learning": 1,
+"Python": 1,
+"TypeScript": 1,
+"RAG": 1,
+"Docker": 1,
+"AWS": 1,
+"CloudFormation": 1,
+"REST": 1,
+"Regression testing": 1,
+"Databricks": 0.5,
+"SOC 2": 1,
+"Compliance": 1,
+"CI/CD": 1
+},
+"years": 10,
 "degree": 0,
 "equal": false,
 "flags": []
@@ -1952,16 +4034,13 @@
 }
 },
 {
-"title": "Refund Specialist",
-"place": "Goodlettsville, TN",
-"portal": "Beacon Hill",
-"url": "https://bhsg.com/jobs/job/f1482433nas-ta_1798494233-refund-specialist-goodlettsville-tennessee/",
+"title": "Labor and Employment Attorney",
+"place": "San Diego, CA",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/labor-and-employment-attorney-san-diego-ca-us?id=W3GEXT-65406",
 "posted": "2026-12-28",
 "facts": {
-"skills": {
-"Compliance": 1,
-"Customer service": 1
-},
+"skills": {},
 "years": 1,
 "degree": 0,
 "equal": false,
@@ -1969,219 +4048,14 @@
 }
 },
 {
-"title": "Administrative Specialist",
-"place": "Franklin, TN",
-"portal": "Beacon Hill",
-"url": "https://bhsg.com/jobs/job/f1480883nas-ta_1798494093-administrative-specialist-franklin-tennessee/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Customer service": 1,
-"Data entry": 1
-},
-"years": 2,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "HR Employee Relations Specialist",
-"place": "Goodlettsville, TN",
-"portal": "Beacon Hill",
-"url": "https://bhsg.com/jobs/job/f1485649nas-ta_1798493939-hr-employee-relations-specialist-goodlettsville-tennessee/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Process improvement": 1,
-"Risk management": 1
-},
-"years": 2,
-"degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Assistant Program Manager Test and Evaluation (PMA-265)",
-"place": "Patuxent River, MD",
+"title": "Service Sales Executive",
+"place": "Memphis, TN",
 "portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/assistant-program-manager-test-and-evaluation-(pma265)-patuxent-river-md-us?id=W3GEXT-62867",
+"url": "https://www.w3global.com/job-openings/job/service-sales-executive-memphis-tn-us?id=W3GEXT-65573",
 "posted": "2026-12-28",
 "facts": {
 "skills": {
-"Project management": 1,
-"Program management": 1
-},
-"years": 10,
-"degree": 3,
-"equal": false,
-"flags": [
-"Mentions US citizenship",
-"Mentions a security clearance"
-]
-}
-},
-{
-"title": "Appliance Technician",
-"place": "Doylestown, PA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/appliance-technician-doylestown-pa-us?id=W3GEXT-63926",
-"posted": "2026-12-28",
-"facts": {
-"skills": {},
-"years": 2,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Tax Accountant/Preparer",
-"place": "Phoenix, AZ",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/tax-accountant/preparer-phoenix-az-us?id=W3GEXT-64420",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"General ledger": 0.5,
-"Tax": 2,
-"QuickBooks": 0.5
-},
-"years": 3,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Structural Steel Production Supervisor",
-"place": "Hillsdale, MO",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/structural-steel-production-supervisor-hillsdale-mo-us?id=W3GEXT-65401",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Project management": 0.5,
-"Compliance": 0.5
-},
-"years": 3,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Vice President",
-"place": "Chicago, IL",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/vice-president-chicago-il-us?id=W3GEXT-65830",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Financial analysis": 0.5,
-"Salesforce": 0.5
-},
-"years": 6,
-"degree": 3,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "CNC Laser Operator",
-"place": "Dallas, TX",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/cnc-laser-operator-dallas-tx-us?id=W3GEXT-65839",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Troubleshooting": 0.5,
-"SAFe": 0.5,
-"SolidWorks": 0.5
-},
-"years": 1,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Senior Machinist",
-"place": "Yonkers, NY",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/senior-machinist-yonkers-ny-us?id=W3GEXT-65367",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Troubleshooting": 0.5
-},
-"years": 10,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Heavy Equipment / Hydraulic Crane Operator",
-"place": "Marshfield, WI",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/heavy-equipment-/-hydraulic-crane-operator-marshfield-wi-us?id=W3GEXT-65366",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Inventory management": 0.5,
-"SAFe": 0.5
-},
-"years": 5,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "CADD Drafter / Technician",
-"place": "Colchester, CT",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/cadd-drafter-/-technician-colchester-ct-us?id=W3GEXT-65814",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Revit": 0.5,
-"AutoCAD": 0.5,
-"Compliance": 0.5
-},
-"years": 2,
-"degree": 0,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Area Maintenance Supervisor",
-"place": "Key West, FL",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/area-maintenance-supervisor-key-west-fl-us?id=W3GEXT-65813",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Compliance": 0.5
-},
-"years": 3,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "AWS NICET Level ii or iii NDT Steel Inspector",
-"place": "Pittsburgh, PA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/aws-nicet-level-ii-or-iii-ndt-steel-inspector-pittsburgh-pa-us?id=W3GEXT-64681",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"AWS": 2
+"Logistics": 0.5
 },
 "years": 0,
 "degree": 0,
@@ -2190,299 +4064,33 @@
 }
 },
 {
-"title": "Structural Engineer",
-"place": "Mill Valley, CA",
+"title": "Commercial Insurance Producer",
+"place": "Belmont, NC",
 "portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/structural-engineer-mill-valley-ca-us?id=W3GEXT-65009",
+"url": "https://www.w3global.com/job-openings/job/commercial-insurance-producer-belmont-nc-us?id=W3GEXT-65212",
 "posted": "2026-12-28",
 "facts": {
 "skills": {
-"Technical support": 0.5,
-"SAFe": 0.5
-},
-"years": 0,
-"degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Insurance - Personal Lines Account Manager",
-"place": "Cincinnati, OH",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/insurance-personal-lines-account-manager-cincinnati-oh-us?id=W3GEXT-65458",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Customer service": 1
-},
-"years": 2,
-"degree": 0,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Tax Manager Accountant",
-"place": "Hollywood, FL",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/tax-manager-accountant-hollywood-fl-us?id=W3GEXT-65838",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Tax": 2,
-"QuickBooks": 1
-},
-"years": 0,
-"degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Senior Attorney - Construction Litigation",
-"place": "Alameda, CA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/senior-attorney-construction-litigation-alameda-ca-us?id=W3GEXT-63674",
-"posted": "2026-12-28",
-"facts": {
-"skills": {},
-"years": 4,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Senior Commercial HVAC Technician",
-"place": "Guilford, CT",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/senior-commercial-hvac-technician-guilford-ct-us?id=W3GEXT-58487",
-"posted": "2026-12-28",
-"facts": {
-"skills": {},
-"years": 10,
-"degree": 0,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Senior CNC Programmer (Mastercam)",
-"place": "Avon, CT",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/senior-cnc-programmer-(mastercam)-avon-ct-us?id=W3GEXT-59568",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Lean": 1
-},
-"years": 5,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Optometrist",
-"place": "Snoqualmie, WA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/optometrist-snoqualmie-wa-us?id=W3GEXT-65837",
-"posted": "2026-12-28",
-"facts": {
-"skills": {},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Physician Assistant",
-"place": "San Antonio, TX",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/physician-assistant-san-antonio-tx-us?id=W3GEXT-62774",
-"posted": "2026-12-28",
-"facts": {
-"skills": {},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Rheumatologist",
-"place": "Orlando, FL",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/rheumatologist-orlando-fl-us?id=W3GEXT-65127",
-"posted": "2026-12-28",
-"facts": {
-"skills": {},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Fleet and Facilities Maintenance Manager",
-"place": "Tulare, CA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/fleet-and-facilities-maintenance-manager-tulare-ca-us?id=W3GEXT-65803",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"PMP": 0.5,
-"Budgeting": 0.5,
-"Project management": 0.5,
-"Compliance": 0.5,
-"SAFe": 0.5,
-"Troubleshooting": 0.5,
-"Requirements gathering": 0.5,
-"Risk management": 0.5
-},
-"years": 0,
-"degree": 2,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Pharmacist – Infusion Services",
-"place": "Naples, FL",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/pharmacist-%E2%80%93-infusion-services-naples-fl-us?id=W3GEXT-65768",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
+"Networking": 0.5,
 "Epic": 0.5,
-"Compliance": 0.5
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Bookkeeper/Administrative Assistant",
-"place": "Upper Marlboro, MD",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/bookkeeper/administrative-assistant-upper-marlboro-md-us?id=W3GEXT-65836",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Excel": 0.5,
-"QuickBooks": 0.5,
-"Data entry": 0.5,
-"Customer service": 0.5
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Customer Success Specialist",
-"place": "Culver City, CA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/customer-success-specialist-culver-city-ca-us?id=W3GEXT-65620",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Troubleshooting": 0.5
+"Salesforce CRM": 0.5,
+"Risk management": 0.5,
+"Account management": 0.5
 },
 "years": 0,
 "degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Maintenance Manager",
-"place": "Eugene, OR",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/maintenance-manager-eugene-or-us?id=W3GEXT-65154",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Troubleshooting": 0.5,
-"SAFe": 0.5
-},
-"years": 0,
-"degree": 0,
 "equal": true,
 "flags": []
 }
 },
 {
-"title": "Civil Engineering AutoCAD Technician",
-"place": "South Bend, IN",
+"title": "Litigation Attorney – Professional Liability Defense",
+"place": "Southfield, MI",
 "portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/civil-engineering-autocad-technician-south-bend-in-us?id=W3GEXT-65260",
+"url": "https://www.w3global.com/job-openings/job/litigation-attorney-%E2%80%93-professional-liability-defense-southfield-mi-us?id=W3GEXT-65847",
 "posted": "2026-12-28",
 "facts": {
-"skills": {
-"Revit": 0.5,
-"AutoCAD": 2,
-"Compliance": 0.5
-},
-"years": 0,
-"degree": 1,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Quality Control Engineer",
-"place": "Manitowoc, WI",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/quality-control-engineer-manitowoc-wi-us?id=W3GEXT-65544",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Excel": 0.5
-},
-"years": 0,
-"degree": 1,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Tax Specialist",
-"place": "Oklahoma City, OK",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/tax-specialist-oklahoma-city-ok-us?id=W3GEXT-65579",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Tax": 2
-},
-"years": 3,
-"degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Financial Controller",
-"place": "Valencia, CA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/financial-controller-valencia-ca-us?id=W3GEXT-65689",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"General ledger": 0.5,
-"Compliance": 0.5,
-"GAAP": 0.5,
-"Tax": 0.5,
-"Payroll": 0.5,
-"Financial reporting": 0.5,
-"QuickBooks": 0.5
-},
+"skills": {},
 "years": 0,
 "degree": 0,
 "equal": false,
@@ -2490,230 +4098,76 @@
 }
 },
 {
-"title": "AI Developer",
-"place": "Birmingham, AL",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001rvt3eak-ai-developer-birmingham-alabama/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Generative AI": 1,
-"RAG": 1,
-"AWS": 1,
-"LLM": 1,
-"Requirements gathering": 1,
-"Splunk": 1,
-"Datadog": 1,
-"Python": 1,
-"SQL": 1,
-"Prompt engineering": 1,
-"EC2": 1,
-"S3": 1,
-"Stakeholder management": 1,
-"NoSQL": 0.5,
-"TensorFlow": 0.5,
-"Java": 0.5,
-"PyTorch": 0.5,
-"OpenShift": 0.5,
-"scikit-learn": 0.5
-},
-"years": 5,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Senior PCS Technician",
+"title": "Senior Commercial Manager",
 "place": "",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001rvxteak-senior-pcs-technician-horsham-pennsylvania/",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/senior-commercial-manager-elizabeth,-nj-us?id=W3GEXT-65116",
 "posted": "2026-12-28",
 "facts": {
 "skills": {
-"Troubleshooting": 1,
-"Technical support": 1,
-"SAFe": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Telecom Engineer II (Fiber)",
-"place": "Raleigh, NC",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001rpwdeaw-telecom-engineer-ii-fiber-raleigh-north-carolina/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Compliance": 1,
-"Visio": 1,
-"Excel": 1,
-"SharePoint": 1,
-"AutoCAD": 1,
-"Project management": 1,
-"Kanban": 1,
-"Jira": 1,
-"Agile": 1
+"Financial reporting": 0.5,
+"Project management": 0.5,
+"PMP": 0.5,
+"Risk management": 0.5,
+"Compliance": 0.5,
+"Forecasting": 0.5,
+"Budgeting": 0.5,
+"Change management": 0.5,
+"Procurement": 0.5
 },
 "years": 15,
-"degree": 1,
-"equal": false,
-"flags": [
-"May not sponsor visas",
-"W2 only",
-"No corp-to-corp"
-]
-}
-},
-{
-"title": "Group Automation Engineer",
-"place": "Novi, MI",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001rsz7eao-group-automation-engineer-novi-michigan/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Troubleshooting": 1,
-"SAFe": 1,
-"Cybersecurity": 1,
-"Data analysis": 1,
-"GCP": 1,
-"Salesforce": 1,
-"AWS": 1
-},
-"years": 0,
 "degree": 2,
 "equal": true,
 "flags": []
 }
 },
 {
-"title": "Technical Project Manager",
-"place": "Englewood Cliffs, NJ",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001rsfleao-technical-project-manager-englewood-cliffs-new-jersey/",
+"title": "ZR-025 Safety Manager / Assistant Safety Director — Swing Shifts",
+"place": "",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/zr025-safety-manager-/-assistant-safety-director-%E2%80%94-swing-shifts-elizabeth,-nj-us?id=W3GEXT-64931",
 "posted": "2026-12-28",
 "facts": {
 "skills": {
-"Payroll": 1,
-"SAP": 1,
-"Workday": 1,
-"Jira": 1,
-"Project management": 1
-},
-"years": 3,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "PM-2",
-"place": "Raleigh, NC",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001rcahea0-pm-2-raleigh-north-carolina/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Stakeholder management": 1,
-"SAFe": 1,
 "Project management": 1,
-"Compliance": 1,
-"Risk management": 1,
-"PMP": 0.5
-},
-"years": 6,
-"degree": 2,
-"equal": true,
-"flags": [
-"May not sponsor visas",
-"W2 only",
-"No corp-to-corp"
-]
-}
-},
-{
-"title": "Software Development Engineer in Test",
-"place": "Charlotte, NC",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001rcvfea0-software-development-engineer-in-test-charlotte-north-carolina/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Test automation": 1,
-"Salesforce CRM": 1,
-"Scrum": 1,
-"TypeScript": 1,
-"Salesforce": 1,
-"Cucumber": 1,
-"Playwright": 1,
-"CI/CD": 1,
-"GitLab": 1,
-"Confluence": 1,
-"Jira": 1,
-"Agile": 1,
-"SQL": 0.5,
-"SOAP": 1,
-"GraphQL": 1,
-"REST": 1,
-"Prompt engineering": 1
-},
-"years": 0,
-"degree": 2,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Sr. Software Engineer (GKE)",
-"place": "Grand Rapids, MI",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001usnteag-sr-software-engineer-gke-grand-rapids-michigan/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Kubernetes": 2,
-"TypeScript": 1,
-"CI/CD": 1,
-"REST": 1,
-"JavaScript": 1,
-".NET": 1,
-"C#": 1,
-"GitHub": 1,
-"Test automation": 1,
-"React": 0.5,
-"Next.js": 0.5
-},
-"years": 5,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "M365 Developer",
-"place": "Washington, VA",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001uvchea4-m365-developer-washington-virginia/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Microsoft 365": 2,
-"Power Apps": 1,
-"Power Automate": 1,
-"SharePoint": 1,
+"SAFe": 1,
 "Compliance": 1
 },
-"years": 8,
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Tax Manager",
+"place": "Mason City, IA",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/tax-manager-mason-city-ia-us?id=W3GEXT-64220",
+"posted": "2026-12-28",
+"facts": {
+"skills": {
+"Tax": 2,
+"Compliance": 0.5
+},
+"years": 5,
 "degree": 2,
 "equal": false,
-"flags": [
-"Mentions US citizenship"
-]
+"flags": []
+}
+},
+{
+"title": "Assistant Resident Engineer (ARE) – Road/Bridge",
+"place": "",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/assistant-resident-engineer-(are)-%E2%80%93-road/bridge-elizabeth,-nj-us?id=W3GEXT-64221",
+"posted": "2026-12-28",
+"facts": {
+"skills": {},
+"years": 10,
+"degree": 0,
+"equal": false,
+"flags": []
 }
 },
 {
@@ -2732,24 +4186,6 @@
 },
 "years": 5,
 "degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Project Manager",
-"place": "Green Bay, WI",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001tiqbeag-project-manager-green-bay-wisconsin/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Cybersecurity": 1,
-"Project management": 1,
-"ServiceNow": 1
-},
-"years": 5,
-"degree": 0,
 "equal": false,
 "flags": []
 }
@@ -2822,6 +4258,24 @@
 "Quality assurance": 1,
 "SDLC": 1,
 "Agile": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Senior PCS Technician",
+"place": "Horsham, PA",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001rvxteak-senior-pcs-technician-horsham-pennsylvania/",
+"posted": "2026-12-28",
+"facts": {
+"skills": {
+"Troubleshooting": 1,
+"Technical support": 1,
+"SAFe": 1
 },
 "years": 0,
 "degree": 0,
@@ -2920,6 +4374,26 @@
 }
 },
 {
+"title": "Technical Project Manager",
+"place": "Englewood Cliffs, NJ",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001rsfleao-technical-project-manager-englewood-cliffs-new-jersey/",
+"posted": "2026-12-28",
+"facts": {
+"skills": {
+"Payroll": 1,
+"SAP": 1,
+"Workday": 1,
+"Jira": 1,
+"Project management": 1
+},
+"years": 3,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
 "title": "Snowflake Administrator",
 "place": "Franklin, TN",
 "portal": "Brooksource",
@@ -2947,6 +4421,97 @@
 },
 "years": 3,
 "degree": 0,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "PM-2",
+"place": "Raleigh, NC",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001rcahea0-pm-2-raleigh-north-carolina/",
+"posted": "2026-12-28",
+"facts": {
+"skills": {
+"Stakeholder management": 1,
+"SAFe": 1,
+"Project management": 1,
+"Compliance": 1,
+"Risk management": 1,
+"PMP": 0.5
+},
+"years": 6,
+"degree": 2,
+"equal": true,
+"flags": [
+"May not sponsor visas",
+"W2 only",
+"No corp-to-corp"
+]
+}
+},
+{
+"title": "Software Development Engineer in Test",
+"place": "Charlotte, NC",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001rcvfea0-software-development-engineer-in-test-charlotte-north-carolina/",
+"posted": "2026-12-28",
+"facts": {
+"skills": {
+"Test automation": 1,
+"Salesforce CRM": 1,
+"Scrum": 1,
+"TypeScript": 1,
+"Salesforce": 1,
+"Cucumber": 1,
+"Playwright": 1,
+"CI/CD": 1,
+"GitLab": 1,
+"Confluence": 1,
+"Jira": 1,
+"Agile": 1,
+"SQL": 0.5,
+"SOAP": 1,
+"GraphQL": 1,
+"REST": 1,
+"Prompt engineering": 1
+},
+"years": 0,
+"degree": 2,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "Sr Cloud Architect",
+"place": "Atlanta, GA",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001ruqxea0-sr-cloud-architect-atlanta-georgia/",
+"posted": "2026-12-28",
+"facts": {
+"skills": {
+"HIPAA": 1,
+"SOC 2": 1,
+"AWS": 1,
+"Compliance": 1,
+"CI/CD": 1,
+"DevOps": 1,
+"IAM": 1,
+"Product management": 1,
+"Networking": 1,
+"Microservices": 1,
+"CloudFormation": 1,
+"Terraform": 1,
+"Prometheus": 1,
+"Grafana": 1,
+"NIST": 1,
+"Cybersecurity": 1,
+"Data analysis": 1,
+"GCP": 1,
+"Salesforce": 1
+},
+"years": 5,
+"degree": 2,
 "equal": true,
 "flags": []
 }
@@ -2992,40 +4557,6 @@
 }
 },
 {
-"title": "Sr Cloud Architect",
-"place": "Atlanta, GA",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001ruqxea0-sr-cloud-architect-atlanta-georgia/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"HIPAA": 1,
-"SOC 2": 1,
-"AWS": 1,
-"Compliance": 1,
-"CI/CD": 1,
-"DevOps": 1,
-"IAM": 1,
-"Product management": 1,
-"Networking": 1,
-"Microservices": 1,
-"CloudFormation": 1,
-"Terraform": 1,
-"Prometheus": 1,
-"Grafana": 1,
-"NIST": 1,
-"Cybersecurity": 1,
-"Data analysis": 1,
-"GCP": 1,
-"Salesforce": 1
-},
-"years": 5,
-"degree": 2,
-"equal": true,
-"flags": []
-}
-},
-{
 "title": "Network Engineer (SDWAN)",
 "place": "Green Bay, WI",
 "portal": "Brooksource",
@@ -3056,79 +4587,37 @@
 }
 },
 {
-"title": "Automation Engineer (MES/PAS-X)",
-"place": "Wilson, NC",
+"title": "AI Developer",
+"place": "Birmingham, AL",
 "portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001f1mbeak-automation-engineer-mes-pas-x-wilson-north-carolina/",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001rvt3eak-ai-developer-birmingham-alabama/",
 "posted": "2026-12-28",
 "facts": {
 "skills": {
-"Technical support": 1,
-"Troubleshooting": 1,
-"GMP": 1,
-"Compliance": 1,
-".NET": 1,
-"Java": 1,
+"Generative AI": 1,
+"RAG": 1,
+"AWS": 1,
+"LLM": 1,
+"Requirements gathering": 1,
+"Splunk": 1,
+"Datadog": 1,
+"Python": 1,
 "SQL": 1,
-"PL/SQL": 1,
-"Requirements gathering": 1
+"Prompt engineering": 1,
+"EC2": 1,
+"S3": 1,
+"Stakeholder management": 1,
+"NoSQL": 0.5,
+"TensorFlow": 0.5,
+"Java": 0.5,
+"PyTorch": 0.5,
+"OpenShift": 0.5,
+"scikit-learn": 0.5
 },
-"years": 8,
-"degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Sr. Frontend Developer",
-"place": "Waukegan, IL",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001f0vnea0-sr-frontend-developer-waukegan-illinois/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"CSS": 1,
-"HTML": 1,
-"JavaScript": 1,
-"Wireframing": 1
-},
-"years": 0,
+"years": 5,
 "degree": 0,
 "equal": false,
 "flags": []
-}
-},
-{
-"title": "Security Analyst/Engineer",
-"place": "Monroe, WI",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001gszxeac-security-analyst-engineer-monroe-wisconsin/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Azure": 1,
-"Microsoft 365": 1,
-"AWS": 1,
-"Vulnerability management": 1,
-"Incident response": 1,
-"SIEM": 1,
-"Active Directory": 1,
-"IAM": 1,
-"Compliance": 1,
-"PCI DSS": 1,
-"Cybersecurity": 1,
-"Okta": 1,
-"Troubleshooting": 1,
-"Python": 0.5,
-"PowerShell": 0.5,
-"CISSP": 0.5
-},
-"years": 0,
-"degree": 2,
-"equal": true,
-"flags": [
-"May not sponsor visas"
-]
 }
 },
 {
@@ -3178,6 +4667,63 @@
 "degree": 2,
 "equal": false,
 "flags": []
+}
+},
+{
+"title": "Automation Engineer (MES/PAS-X)",
+"place": "Wilson, NC",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001f1mbeak-automation-engineer-mes-pas-x-wilson-north-carolina/",
+"posted": "2026-12-28",
+"facts": {
+"skills": {
+"Technical support": 1,
+"Troubleshooting": 1,
+"GMP": 1,
+"Compliance": 1,
+".NET": 1,
+"Java": 1,
+"SQL": 1,
+"PL/SQL": 1,
+"Requirements gathering": 1
+},
+"years": 8,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Security Analyst/Engineer",
+"place": "Monroe, WI",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001gszxeac-security-analyst-engineer-monroe-wisconsin/",
+"posted": "2026-12-28",
+"facts": {
+"skills": {
+"Azure": 1,
+"Microsoft 365": 1,
+"AWS": 1,
+"Vulnerability management": 1,
+"Incident response": 1,
+"SIEM": 1,
+"Active Directory": 1,
+"IAM": 1,
+"Compliance": 1,
+"PCI DSS": 1,
+"Cybersecurity": 1,
+"Okta": 1,
+"Troubleshooting": 1,
+"Python": 0.5,
+"PowerShell": 0.5,
+"CISSP": 0.5
+},
+"years": 0,
+"degree": 2,
+"equal": true,
+"flags": [
+"May not sponsor visas"
+]
 }
 },
 {
@@ -3253,34 +4799,6 @@
 }
 },
 {
-"title": "Senior Product Manager",
-"place": "Phoenix, AZ",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001eyojeak-senior-product-manager-phoenix-arizona/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Customer service": 1,
-"User stories": 1,
-"Agile": 1,
-"Scrum": 0.5,
-"Lean": 0.5,
-"Kanban": 0.5,
-"Jira": 0.5,
-"EHR": 0.5,
-"Cybersecurity": 1,
-"Data analysis": 1,
-"GCP": 1,
-"Salesforce": 1,
-"AWS": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
 "title": "Tier 1 Technical Support",
 "place": "Scott Air Force Base, IL",
 "portal": "Brooksource",
@@ -3334,6 +4852,109 @@
 }
 },
 {
+"title": "Senior Product Manager",
+"place": "Phoenix, AZ",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001eyojeak-senior-product-manager-phoenix-arizona/",
+"posted": "2026-12-28",
+"facts": {
+"skills": {
+"Customer service": 1,
+"User stories": 1,
+"Agile": 1,
+"Scrum": 0.5,
+"Lean": 0.5,
+"Kanban": 0.5,
+"Jira": 0.5,
+"EHR": 0.5,
+"Cybersecurity": 1,
+"Data analysis": 1,
+"GCP": 1,
+"Salesforce": 1,
+"AWS": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Tech Lead",
+"place": "Washington, DC",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001dttrea4-tech-lead-washington-dc/",
+"posted": "2026-12-28",
+"facts": {
+"skills": {
+".NET": 1,
+"Azure": 1,
+"Compliance": 1,
+"Quality assurance": 1,
+"CI/CD": 1,
+"Regression testing": 1,
+"Postman": 1,
+"Selenium": 1,
+"Playwright": 1,
+"Azure DevOps": 0.5,
+"Cybersecurity": 1,
+"Data analysis": 1,
+"GCP": 1,
+"Salesforce": 1,
+"AWS": 1
+},
+"years": 5,
+"degree": 0,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "Senior Developer",
+"place": "Washington, DC",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001dtwfeao-senior-developer-washington-dc/",
+"posted": "2026-12-28",
+"facts": {
+"skills": {
+".NET": 1,
+"Azure": 1,
+"Compliance": 1,
+"Angular": 1,
+"React": 1,
+"C#": 1,
+"Azure DevOps": 1,
+"Cybersecurity": 1,
+"Data analysis": 1,
+"GCP": 1,
+"Salesforce": 1,
+"AWS": 1
+},
+"years": 5,
+"degree": 0,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "Design Project Manager (DFW)",
+"place": "Haslet, TX",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001dqzheak-design-project-manager-dfw-haslet-texas/",
+"posted": "2026-12-28",
+"facts": {
+"skills": {
+"Procurement": 1,
+"Customer service": 1,
+"AutoCAD": 0.5
+},
+"years": 3,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
 "title": "Sr. Software Engineer, Compute Engineering",
 "place": "New York, NY",
 "portal": "Brooksource",
@@ -3384,81 +5005,6 @@
 }
 },
 {
-"title": "Senior Developer",
-"place": "Washington, DC",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001dtwfeao-senior-developer-washington-dc/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-".NET": 1,
-"Azure": 1,
-"Compliance": 1,
-"Angular": 1,
-"React": 1,
-"C#": 1,
-"Azure DevOps": 1,
-"Cybersecurity": 1,
-"Data analysis": 1,
-"GCP": 1,
-"Salesforce": 1,
-"AWS": 1
-},
-"years": 5,
-"degree": 0,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Tech Lead",
-"place": "Washington, DC",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001dttrea4-tech-lead-washington-dc/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-".NET": 1,
-"Azure": 1,
-"Compliance": 1,
-"Quality assurance": 1,
-"CI/CD": 1,
-"Regression testing": 1,
-"Postman": 1,
-"Selenium": 1,
-"Playwright": 1,
-"Azure DevOps": 0.5,
-"Cybersecurity": 1,
-"Data analysis": 1,
-"GCP": 1,
-"Salesforce": 1,
-"AWS": 1
-},
-"years": 5,
-"degree": 0,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Design Project Manager (DFW)",
-"place": "Haslet, TX",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001dqzheak-design-project-manager-dfw-haslet-texas/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Procurement": 1,
-"Customer service": 1,
-"AutoCAD": 0.5
-},
-"years": 3,
-"degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
 "title": "Sr Data Scientist",
 "place": "Tampa, FL",
 "portal": "Brooksource",
@@ -3490,29 +5036,6 @@
 },
 "years": 7,
 "degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Launch Manager",
-"place": "Belleville, MI",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001czlveas-launch-manager-belleville-michigan/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Supply chain": 1,
-"Program management": 1,
-"PMP": 0.5,
-"Cybersecurity": 1,
-"Data analysis": 1,
-"GCP": 1,
-"Salesforce": 1,
-"AWS": 1
-},
-"years": 8,
-"degree": 0,
 "equal": false,
 "flags": []
 }
@@ -3631,33 +5154,6 @@
 }
 },
 {
-"title": "Senior Administrative Assistant in Fort Wayne, IN, for our Direct client",
-"place": "Fort Wayne, IN",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214273/senior-administrative-assistant-in-fort-wayne-in-for-our-direct-client/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Procurement": 1,
-"Logistics": 1,
-"Supply chain": 1,
-"Customer service": 1,
-"Excel": 1,
-"Power BI": 0.5,
-"PeopleSoft": 0.5,
-"Workday": 0.5,
-"Accounts payable": 0.5,
-"Microsoft 365": 0.5,
-"SAFe": 0.5,
-"Compliance": 0.5
-},
-"years": 3,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
 "title": "Engineer II",
 "place": "Salt Lake City, UT",
 "portal": "IIC",
@@ -3744,20 +5240,6 @@
 }
 },
 {
-"title": "Machine Operator",
-"place": "Kinston, NC",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214256/machine-operator/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {},
-"years": 5,
-"degree": 0,
-"equal": true,
-"flags": []
-}
-},
-{
 "title": "Ld Tech Field Engineer",
 "place": "Kansas City, MO",
 "portal": "IIC",
@@ -3818,6 +5300,34 @@
 "Project management": 2
 },
 "years": 3,
+"degree": 0,
+"equal": false,
+"flags": [
+"Mentions US citizenship"
+]
+}
+},
+{
+"title": "Senior BA",
+"place": "Baltimore, MD",
+"portal": "INSPYR Solutions",
+"url": "https://www.inspyrsolutions.com/job/26-161204-senior-ba-baltimore-md/",
+"posted": "2026-12-28",
+"facts": {
+"skills": {
+"Business analysis": 1,
+"UAT": 1,
+"Change management": 1,
+"ETL": 1,
+"SQL": 1,
+"Requirements gathering": 1,
+"Stakeholder management": 1,
+"Oracle": 0.5,
+"Workday": 0.5,
+"Waterfall": 1,
+"Agile": 1
+},
+"years": 0,
 "degree": 0,
 "equal": false,
 "flags": [
@@ -3888,6 +5398,37 @@
 }
 },
 {
+"title": "IT Field Services Specialist",
+"place": "Mentone, TX",
+"portal": "INSPYR Solutions",
+"url": "https://www.inspyrsolutions.com/job/26-161212-it-field-services-specialist-mentone-tx/",
+"posted": "2026-12-28",
+"facts": {
+"skills": {
+"Cybersecurity": 1,
+"Help desk": 1,
+"DNS": 1,
+"Troubleshooting": 1,
+"Incident response": 1,
+"Networking": 1,
+"Cisco": 0.5,
+"SD-WAN": 0.5,
+"Active Directory": 0.5,
+"Windows Server": 0.5,
+"VMware": 0.5,
+"Hyper-V": 0.5,
+"ServiceNow": 0.5,
+"ITIL": 0.5
+},
+"years": 0,
+"degree": 0,
+"equal": true,
+"flags": [
+"Mentions US citizenship"
+]
+}
+},
+{
 "title": "Technical Sourcer",
 "place": "Long Beach, CA",
 "portal": "INSPYR Solutions",
@@ -3900,44 +5441,6 @@
 "years": 5,
 "degree": 0,
 "equal": true,
-"flags": []
-}
-},
-{
-"title": "NextGen Engineer I/II – Full Stack Software Engineer.",
-"place": "Sparks, MD",
-"portal": "INSPYR Solutions",
-"url": "https://www.inspyrsolutions.com/job/26-161207-nextgen-engineer-i-ii-full-stack-software-engineer-sparks-md/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"AWS": 1,
-"Python": 1,
-"Golang": 1,
-"React": 1,
-"Microservices": 1,
-"Quality assurance": 1,
-"Machine learning": 1,
-"DevOps": 1,
-"UX design": 1,
-"TypeScript": 1,
-"JavaScript": 1,
-"REST": 1,
-"Kubernetes": 1,
-"Docker": 1,
-"PostgreSQL": 1,
-"CI/CD": 1,
-"Test automation": 1,
-"Troubleshooting": 1,
-"SQL": 1,
-"Git": 1,
-"GitHub": 1,
-"Generative AI": 1,
-"TDD": 1
-},
-"years": 0,
-"degree": 2,
-"equal": false,
 "flags": []
 }
 },
@@ -3990,142 +5493,21 @@
 "facts": null
 },
 {
-"title": "Semiconductor Engineering Technican $1,000 Sign-On Bonus",
-"place": "",
-"portal": "Yoh",
-"url": "https://jobs.yoh.com/job-details/semiconductor-engineering-technican-1000-sign-on-bonus-in-manufacturing-production-jobs-1844722",
+"title": "KYC Policy Strategic Change Analyst",
+"place": "Tampa, FL",
+"portal": "Motion Recruitment",
+"url": "https://motionrecruitment.com/tech-jobs/tampa/contract/kyc-policy-strategic-change-analyst/897165",
 "posted": "2026-12-28",
 "facts": {
 "skills": {
-"Troubleshooting": 1,
-"SAFe": 0.5,
-"Recruiting": 0.5
-},
-"years": 4,
-"degree": 1,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Intermediate Assembly Tech ($1,000 Sign On Bonus)",
-"place": "",
-"portal": "Yoh",
-"url": "https://jobs.yoh.com/job-details/intermediate-assembly-tech-1000-sign-on-bonus-in-production-or-manufacturing-jobs-1844716",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Troubleshooting": 1,
-"SAFe": 1,
-"Recruiting": 0.5
-},
-"years": 2,
-"degree": 1,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Manufacturing Technician",
-"place": "",
-"portal": "Yoh",
-"url": "https://jobs.yoh.com/job-details/manufacturing-technician-in-manufacturing-production-jobs-1844678",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"SAFe": 0.5,
-"Recruiting": 0.5
-},
-"years": 1,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Senior IBM MQ, WAS , Tomcat Engineer",
-"place": "",
-"portal": "Yoh",
-"url": "https://jobs.yoh.com/job-details/senior-ibm-mq-was-tomcat-engineer-in-information-technology-jobs-1844520",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"WebSphere": 1,
-"Tomcat": 2,
-"Troubleshooting": 1,
-"Java": 1,
-"Bash": 1,
-"Linux": 1,
-"Unix": 1,
-"Ansible": 1,
-"GitHub": 1,
-"DevOps": 1,
-"Jenkins": 1,
-"GitLab": 1,
-"Puppet": 1,
-"AWS": 1,
-"Splunk": 0.5,
-"Cybersecurity": 0.5,
-"Compliance": 0.5,
-"SAFe": 0.5,
-"Recruiting": 0.5
+"KYC": 2,
+"AML": 0.5,
+"Change management": 0.5,
+"Risk management": 0.5,
+"Compliance": 0.5
 },
 "years": 7,
 "degree": 2,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Family Nurse Practitioner",
-"place": "",
-"portal": "Yoh",
-"url": "https://jobs.yoh.com/job-details/family-nurse-practitioner-in-healthcare-jobs-1844500",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"SAFe": 0.5,
-"Recruiting": 0.5
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Medical Assistant (certified)",
-"place": "",
-"portal": "Yoh",
-"url": "https://jobs.yoh.com/job-details/medical-assistant-certified-in-healthcare-jobs-1844499",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"SAFe": 0.5,
-"Recruiting": 0.5
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Data Operations Specialist- Reference Data",
-"place": "",
-"portal": "Yoh",
-"url": "https://jobs.yoh.com/job-details/data-operations-specialist-reference-data-in-information-technology-jobs-1844490",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Snowflake": 1,
-"SQL": 1,
-"Troubleshooting": 1,
-"SAFe": 0.5,
-"Recruiting": 0.5
-},
-"years": 10,
-"degree": 0,
 "equal": false,
 "flags": []
 }
@@ -4149,53 +5531,6 @@
 }
 },
 {
-"title": "KYC Policy Strategic Change Analyst",
-"place": "Tampa, FL",
-"portal": "Motion Recruitment",
-"url": "https://motionrecruitment.com/tech-jobs/tampa/contract/kyc-policy-strategic-change-analyst/897165",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"KYC": 2,
-"AML": 0.5,
-"Change management": 0.5,
-"Risk management": 0.5,
-"Compliance": 0.5
-},
-"years": 7,
-"degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Data Scientist - Insurance Workflows (Boston, MA)",
-"place": "Boston, MA",
-"portal": "Motion Recruitment",
-"url": "https://motionrecruitment.com/tech-jobs/boston/direct-hire/data-scientist-insurance-workflows-boston-ma/897167",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Machine learning": 1,
-"Python": 1,
-"SQL": 1,
-"Prompt engineering": 1,
-"Generative AI": 1,
-"Statistics": 1,
-"Data analysis": 1,
-"MLOps": 1,
-"Project management": 1,
-"LLM": 1,
-"Data governance": 1,
-"Requirements gathering": 1
-},
-"years": 8,
-"degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
 "title": "Senior Systems Engineer (Linux, DNS/DHCP, VMware)",
 "place": "San Francisco, CA",
 "portal": "Eclaro",
@@ -4211,116 +5546,6 @@
 "Ansible": 1,
 "Python": 1,
 "Compliance": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Comm &amp; Network Tech Analyst",
-"place": "La Jolla, CA",
-"portal": "Eclaro",
-"url": "https://www.careers-eclaro.com/job/6618/comm_amp_network_tech_analyst",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Recruiting": 1,
-"SAFe": 1,
-"Troubleshooting": 1,
-"Networking": 1,
-"Cisco": 1,
-"Compliance": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Project Superintendent (WTP/WWTP)",
-"place": "Hinckley, OH",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/project-superintendent-(wtp/wwtp)-hinckley-oh-us?id=W3GEXT-65084",
-"posted": "2026-12-27",
-"facts": {
-"skills": {
-"Project management": 0.5,
-"Compliance": 0.5
-},
-"years": 0,
-"degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Business Development Manager (Water & Fire Damage Restoration)",
-"place": "Van Nuys, CA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/business-development-manager-(water-&-fire-damage-restoration)-van-nuys-ca-us?id=W3GEXT-64454",
-"posted": "2026-12-27",
-"facts": {
-"skills": {
-"Salesforce CRM": 0.5,
-"Salesforce": 0.5
-},
-"years": 3,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Heavy Civil Bridge Superintendent",
-"place": "Cincinnati, OH",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/heavy-civil-bridge-superintendent-cincinnati-oh-us?id=W3GEXT-65083",
-"posted": "2026-12-27",
-"facts": {
-"skills": {
-"Compliance": 0.5
-},
-"years": 10,
-"degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Bridge Superintendent",
-"place": "Hinckley, OH",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/bridge-superintendent-hinckley-oh-us?id=W3GEXT-65085",
-"posted": "2026-12-27",
-"facts": {
-"skills": {
-"Compliance": 0.5
-},
-"years": 0,
-"degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Senior Cloud Infrastructure Design Engineer",
-"place": "Louisville, KY",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001u79xeac-senior-cloud-infrastructure-design-engineer-louisville-kentucky/",
-"posted": "2026-12-27",
-"facts": {
-"skills": {
-"Accessibility": 1,
-".NET": 1,
-"PostgreSQL": 1,
-"Databricks": 1,
-"MongoDB": 1,
-"CI/CD": 1,
-"SAFe": 1,
-"Agile": 1
 },
 "years": 0,
 "degree": 0,
@@ -4420,6 +5645,29 @@
 "flags": [
 "May not sponsor visas"
 ]
+}
+},
+{
+"title": "Senior Cloud Infrastructure Design Engineer",
+"place": "Louisville, KY",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001u79xeac-senior-cloud-infrastructure-design-engineer-louisville-kentucky/",
+"posted": "2026-12-27",
+"facts": {
+"skills": {
+"Accessibility": 1,
+".NET": 1,
+"PostgreSQL": 1,
+"Databricks": 1,
+"MongoDB": 1,
+"CI/CD": 1,
+"SAFe": 1,
+"Agile": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
 }
 },
 {
@@ -4656,429 +5904,6 @@
 }
 },
 {
-"title": "Senior Geotechnical Engineer",
-"place": "Phoenix, AZ",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/senior-geotechnical-engineer-phoenix-az-us?id=W3GEXT-65623",
-"posted": "2026-12-24",
-"facts": {
-"skills": {
-"Quality assurance": 1,
-"Project management": 1
-},
-"years": 15,
-"degree": 2,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Paralegal",
-"place": "Los Angeles, CA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/paralegal-los-angeles-ca-us?id=W3GEXT-60457",
-"posted": "2026-12-24",
-"facts": {
-"skills": {},
-"years": 1,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Associate",
-"place": "Washington, DC",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/associate-washington-dc-us?id=W3GEXT-64333",
-"posted": "2026-12-24",
-"facts": {
-"skills": {},
-"years": 3,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Staff Accountant",
-"place": "Los Angeles, CA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/staff-accountant-los-angeles-ca-us?id=W3GEXT-65835",
-"posted": "2026-12-24",
-"facts": {
-"skills": {
-"QuickBooks": 0.5,
-"Tax": 0.5,
-"GAAP": 0.5
-},
-"years": 3,
-"degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Manager Regulatory Affairs and Customer Quality",
-"place": "Watertown, CT",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/manager-regulatory-affairs-and-customer-quality-watertown-ct-us?id=W3GEXT-65464",
-"posted": "2026-12-24",
-"facts": {
-"skills": {
-"Six Sigma": 0.5,
-"Compliance": 0.5,
-"Auditing": 0.5,
-"Excel": 0.5,
-"Quality assurance": 0.5,
-"Lean": 0.5
-},
-"years": 10,
-"degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Senior Tax Accountant",
-"place": "Los Angeles, CA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/senior-tax-accountant-los-angeles-ca-us?id=W3GEXT-65834",
-"posted": "2026-12-24",
-"facts": {
-"skills": {
-"Tax": 2,
-"Compliance": 0.5,
-"Excel": 0.5,
-"Financial reporting": 0.5,
-"QuickBooks": 0.5
-},
-"years": 5,
-"degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Interventional Pain Management Physician (MD/DO)",
-"place": "Tulsa, OK",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/interventional-pain-management-physician-(md/do)-tulsa-ok-us?id=W3GEXT-59184",
-"posted": "2026-12-24",
-"facts": {
-"skills": {
-"Epic": 0.5,
-"Compliance": 0.5,
-"HIPAA": 0.5,
-"EHR": 0.5
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Diesel Mechanic",
-"place": "Dyersville, IA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/diesel-mechanic-dyersville-ia-us?id=W3GEXT-65788",
-"posted": "2026-12-24",
-"facts": {
-"skills": {
-"SAFe": 0.5
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Litigation Attorney",
-"place": "San Francisco, CA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/litigation-attorney-san-francisco-ca-us?id=W3GEXT-61408",
-"posted": "2026-12-24",
-"facts": {
-"skills": {},
-"years": 1,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "California Workers' Compensation Defense Attorney",
-"place": "Burbank, CA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/california-workers'-compensation-defense-attorney-burbank-ca-us?id=W3GEXT-55736",
-"posted": "2026-12-24",
-"facts": {
-"skills": {},
-"years": 2,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Plaintiff Personal Injury Attorney",
-"place": "Queens, NY",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/plaintiff-personal-injury-attorney-queens-ny-us?id=W3GEXT-52683",
-"posted": "2026-12-24",
-"facts": {
-"skills": {},
-"years": 3,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Auto Liability & Coverage Defense Attorney",
-"place": "Manhattan, NY",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/auto-liability-&-coverage-defense-attorney-manhattan-ny-us?id=W3GEXT-53510",
-"posted": "2026-12-24",
-"facts": {
-"skills": {
-"Compliance": 0.5
-},
-"years": 3,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Personal Injury Litigation Attorney - Bilingual (Spanish)",
-"place": "Los Angeles, CA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/personal-injury-litigation-attorney-bilingual-(spanish)-los-angeles-ca-us?id=W3GEXT-54383",
-"posted": "2026-12-24",
-"facts": {
-"skills": {},
-"years": 1,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Employment Law Associate",
-"place": "Torrance, CA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/employment-law-associate-torrance-ca-us?id=W3GEXT-54689",
-"posted": "2026-12-24",
-"facts": {
-"skills": {},
-"years": 1,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Senior Estate Planning Attorney",
-"place": "Clifton, NJ",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/senior-estate-planning-attorney-clifton-nj-us?id=W3GEXT-55256",
-"posted": "2026-12-24",
-"facts": {
-"skills": {},
-"years": 3,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Divorce & Family Law Attorney",
-"place": "Hackensack, NJ",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/divorce-&-family-law-attorney-hackensack-nj-us?id=W3GEXT-55337",
-"posted": "2026-12-24",
-"facts": {
-"skills": {},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Insurance Coverage Partner - Third-Party Liability",
-"place": "Chicago, IL",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/insurance-coverage-partner-thirdparty-liability-chicago-il-us?id=W3GEXT-57991",
-"posted": "2026-12-24",
-"facts": {
-"skills": {},
-"years": 7,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Senior Family Law Attorney (100% remote)",
-"place": "Seattle, WA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/senior-family-law-attorney-(100%-remote)-seattle-wa-us?id=W3GEXT-56785",
-"posted": "2026-12-24",
-"facts": {
-"skills": {},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Division Manager",
-"place": "Santa Rosa, CA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/division-manager-santa-rosa-ca-us?id=W3GEXT-62122",
-"posted": "2026-12-24",
-"facts": {
-"skills": {
-"Accounts receivable": 0.5,
-"Compliance": 0.5,
-"Customer service": 0.5
-},
-"years": 5,
-"degree": 0,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Plaintiff Personal Injury Associate Attorney",
-"place": "Arroyo Grande, CA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/plaintiff-personal-injury-associate-attorney-arroyo-grande-ca-us?id=W3GEXT-57675",
-"posted": "2026-12-24",
-"facts": {
-"skills": {},
-"years": 2,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Associate Attorney - Personal Injury/Insurance Defense",
-"place": "Houston, TX",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/associate-attorney-personal-injury/insurance-defense-houston-tx-us?id=W3GEXT-58418",
-"posted": "2026-12-24",
-"facts": {
-"skills": {},
-"years": 1,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Warehouse Shop Tech",
-"place": "Greater Montgomery Area, AL",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/warehouse-shop-tech-greater-montgomery-area-al-us?id=W3GEXT-64871",
-"posted": "2026-12-24",
-"facts": {
-"skills": {
-"SAFe": 0.5
-},
-"years": 0,
-"degree": 0,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Insurance Coverage Litigation Attorney(s)",
-"place": "San Francisco, CA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/insurance-coverage-litigation-attorney(s)-san-francisco-ca-us?id=W3GEXT-58930",
-"posted": "2026-12-24",
-"facts": {
-"skills": {},
-"years": 5,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Experienced Personal Injury Trial Attorney",
-"place": "Port Washington, NY",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/experienced-personal-injury-trial-attorney-port-washington-ny-us?id=W3GEXT-60738",
-"posted": "2026-12-24",
-"facts": {
-"skills": {},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Financial Controller (Aviation)",
-"place": "Opa-Locka, FL",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/financial-controller-(aviation)-opalocka-fl-us?id=W3GEXT-65197",
-"posted": "2026-12-24",
-"facts": {
-"skills": {
-"General ledger": 0.5,
-"Financial reporting": 0.5,
-"Payroll": 0.5,
-"Excel": 0.5
-},
-"years": 4,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Real Estate Paralegal",
-"place": "Mount Pleasant, SC",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/real-estate-paralegal-mount-pleasant-sc-us?id=W3GEXT-59393",
-"posted": "2026-12-24",
-"facts": {
-"skills": {
-"Compliance": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Senior Tax Manager",
-"place": "Palmetto, GA",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/senior-tax-manager-palmetto-ga-us?id=W3GEXT-65196",
-"posted": "2026-12-24",
-"facts": {
-"skills": {
-"Tax": 2,
-"Compliance": 0.5
-},
-"years": 7,
-"degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
 "title": "Distribution Associate",
 "place": "Four Oaks, NC",
 "portal": "IIC",
@@ -5095,32 +5920,6 @@
 "degree": 0,
 "equal": false,
 "flags": []
-}
-},
-{
-"title": "Financial Crimes & Regulatory Audit Consultant",
-"place": "Remote, IA",
-"portal": "INSPYR Solutions",
-"url": "https://www.inspyrsolutions.com/job/26-161158-financial-crimes-regulatory-audit-consultant-remote-ia/",
-"posted": "2026-12-24",
-"facts": {
-"skills": {
-"Compliance": 1,
-"AML": 1,
-"KYC": 1,
-"Risk management": 1,
-"Data governance": 1,
-"Python": 1,
-"SAS": 1,
-"SQL": 1,
-"Data analysis": 0.5
-},
-"years": 0,
-"degree": 0,
-"equal": true,
-"flags": [
-"Mentions US citizenship"
-]
 }
 },
 {
@@ -5154,41 +5953,6 @@
 "url": "https://staffline.compunnel.com/Support/UploadResume?JobId=zmg6lYj1obK03lb5GqUn2g%3d%3d&Source=4414&EntityGroup=2321",
 "posted": "2026-12-24",
 "facts": null
-},
-{
-"title": "Senior C# .NET developer // Must be near Boston",
-"place": "Boston, MA",
-"portal": "Motion Recruitment",
-"url": "https://motionrecruitment.com/tech-jobs/boston/direct-hire/senior-c-sharp-dot-net-developer-must-be-near-boston/897154",
-"posted": "2026-12-24",
-"facts": {
-"skills": {
-".NET": 2,
-"C#": 2
-},
-"years": 6,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Technical Service Ambassador - Hardware/Customer Service",
-"place": "San Francisco, CA",
-"portal": "Motion Recruitment",
-"url": "https://motionrecruitment.com/tech-jobs/san-francisco/direct-hire/technical-service-ambassador-hardware-customer-service/897149",
-"posted": "2026-12-24",
-"facts": {
-"skills": {
-"Technical support": 1,
-"Troubleshooting": 1,
-"Customer service": 2
-},
-"years": 5,
-"degree": 0,
-"equal": false,
-"flags": []
-}
 },
 {
 "title": "Building Management System Lead / North America Solution &amp; Execution Lead",
@@ -5293,100 +6057,6 @@
 }
 },
 {
-"title": "Application Architect Data Modeling",
-"place": "Jersey City, NJ",
-"portal": "Matlen Silver",
-"url": "https://matlensilver.com/job/application-architect-data-modeling-61668549/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Data modeling": 2,
-"Oracle": 1,
-"NLP": 1,
-"LLM": 1,
-"Requirements gathering": 1,
-"SQL": 1,
-"Java": 1
-},
-"years": 10,
-"degree": 0,
-"equal": false,
-"flags": [
-"No corp-to-corp"
-]
-}
-},
-{
-"title": "Mechanical Engineering - Contractor - L5",
-"place": "Greenville, TX",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214228/mechanical-engineering-contractor-l5/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Project management": 1,
-"Process improvement": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": [
-"Mentions a security clearance"
-]
-}
-},
-{
-"title": "Manufacturing Technician - Contractor - A",
-"place": "",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214227/manufacturing-technician-contractor-a/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Quality assurance": 1,
-"Troubleshooting": 1,
-"Process improvement": 0.5
-},
-"years": 0,
-"degree": 0,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Business Analyst - Contractor - L3",
-"place": "Camden, NJ",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214225/business-analyst-contractor-l3/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Business analysis": 2,
-"Project management": 1,
-"Financial analysis": 0.5,
-"Process improvement": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Facilities Technician - Contractor - D",
-"place": "",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214226/facilities-technician-contractor-d/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {},
-"years": 8,
-"degree": 1,
-"equal": true,
-"flags": []
-}
-},
-{
 "title": "Quality - Contractor - L3",
 "place": "",
 "portal": "IIC",
@@ -5399,95 +6069,6 @@
 "Project management": 1,
 "Process improvement": 1
 },
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Mechanical Engineering - Contractor - L4",
-"place": "Lee's Summit, MO",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214224/mechanical-engineering-contractor-l4/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Project management": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Manufacturing Technician - Contractor - A",
-"place": "",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214221/manufacturing-technician-contractor-a/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Quality assurance": 1,
-"Process improvement": 1
-},
-"years": 0,
-"degree": 0,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Aerodynamics Engineering - Contractor - L3",
-"place": "",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214217/aerodynamics-engineering-contractor-l3/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Manufacturing Technician - Contractor - A",
-"place": "",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214219/manufacturing-technician-contractor-a/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {},
-"years": 0,
-"degree": 0,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Manufacturing Technician - Contractor - A",
-"place": "",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214218/manufacturing-technician-contractor-a/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {},
-"years": 0,
-"degree": 0,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Software Engineering - Contractor - L2",
-"place": "Waco, TX",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214215/software-engineering-contractor-l2/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {},
 "years": 0,
 "degree": 0,
 "equal": false,
@@ -5511,36 +6092,6 @@
 }
 },
 {
-"title": "Facilities Support - Contractor - B",
-"place": "Anaheim, CA",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214212/facilities-support-contractor-b/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {},
-"years": 4,
-"degree": 1,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Machinist - Contractor - B",
-"place": "Waco, TX",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214210/machinist-contractor-b/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {},
-"years": 4,
-"degree": 1,
-"equal": true,
-"flags": [
-"Mentions a security clearance"
-]
-}
-},
-{
 "title": "Mechanical Engineering - Contractor - L2",
 "place": "Tulsa, OK",
 "portal": "IIC",
@@ -5548,72 +6099,6 @@
 "posted": "2026-12-23",
 "facts": {
 "skills": {},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Software Engineering - Contractor - L2",
-"place": "Waco, TX",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214184/software-engineering-contractor-l2/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Quality assurance": 1,
-"Test automation": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Inventory Management - Contractor - B",
-"place": "Tulsa, OK",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214185/inventory-management-contractor-b/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Inventory management": 2,
-"Logistics": 1
-},
-"years": 4,
-"degree": 1,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Mechanical Engineering - Contractor - L5",
-"place": "Greenville, TX",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214183/mechanical-engineering-contractor-l5/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Project management": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Project Management - Contractor - L2",
-"place": "Anaheim, CA",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214181/project-management-contractor-l2/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Project management": 2
-},
 "years": 0,
 "degree": 0,
 "equal": false,
@@ -5638,120 +6123,17 @@
 }
 },
 {
-"title": "Inventory Management - Contractor - B",
-"place": "Tulsa, OK",
+"title": "Associate Operator, Digital Manufacturing",
+"place": "Bohemia, NY",
 "portal": "IIC",
-"url": "https://www.iic.com/job-opening/214176/inventory-management-contractor-b/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Inventory management": 2,
-"Logistics": 1,
-"Compliance": 1,
-"Supply chain": 1
-},
-"years": 4,
-"degree": 1,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Mechanical Engineering - Contractor - L5",
-"place": "Greenville, TX",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214178/mechanical-engineering-contractor-l5/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Project management": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": [
-"Mentions a security clearance"
-]
-}
-},
-{
-"title": "Mechanical Engineering - Contractor - L5",
-"place": "Greenville, TX",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214179/mechanical-engineering-contractor-l5/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Project management": 1,
-"Compliance": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": [
-"Mentions a security clearance"
-]
-}
-},
-{
-"title": "Mechanical Engineering - Contractor - L5",
-"place": "Greenville, TX",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214173/mechanical-engineering-contractor-l5/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Project management": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": [
-"Mentions a security clearance"
-]
-}
-},
-{
-"title": "Inventory Management - Contractor - C",
-"place": "Anaheim, CA",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214172/inventory-management-contractor-c/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Inventory management": 2,
-"Logistics": 1
-},
-"years": 6,
-"degree": 1,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Software Engineering - Contractor - L1",
-"place": "Waco, TX",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214170/software-engineering-contractor-l1/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {},
-"years": 0,
-"degree": 2,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Facilities Support - Contractor - A",
-"place": "Anaheim, CA",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214171/facilities-support-contractor-a/",
+"url": "https://www.iic.com/job-opening/214135/associate-operator-digital-manufacturing/",
 "posted": "2026-12-23",
 "facts": {
 "skills": {
 "SAFe": 1,
-"Inventory management": 1
+"GMP": 1,
+"Compliance": 1,
+"Troubleshooting": 1
 },
 "years": 0,
 "degree": 0,
@@ -5760,28 +6142,228 @@
 }
 },
 {
-"title": "Mechanical Engineering - Contractor - L5",
-"place": "Greenville, TX",
+"title": "Assembly Mechanic",
+"place": "Wichita, KS",
 "portal": "IIC",
-"url": "https://www.iic.com/job-opening/214166/mechanical-engineering-contractor-l5/",
+"url": "https://www.iic.com/job-opening/214134/assembly-mechanic/",
 "posted": "2026-12-23",
 "facts": {
-"skills": {
-"Project management": 1
-},
-"years": 0,
+"skills": {},
+"years": 5,
 "degree": 0,
 "equal": false,
-"flags": [
-"Mentions a security clearance"
-]
+"flags": []
 }
 },
 {
-"title": "Software Engineering - Contractor - L1",
-"place": "Waco, TX",
+"title": "Formulation Technician II",
+"place": "Plainville, MA",
 "portal": "IIC",
-"url": "https://www.iic.com/job-opening/214163/software-engineering-contractor-l1/",
+"url": "https://www.iic.com/job-opening/214133/formulation-technician-ii/",
+"posted": "2026-12-23",
+"facts": {
+"skills": {
+"Compliance": 1,
+"GMP": 1
+},
+"years": 2,
+"degree": 1,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "IT Mfg Systems Support Specialist",
+"place": "Middletown, VA",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214132/it-mfg-systems-support-specialist/",
+"posted": "2026-12-23",
+"facts": {
+"skills": {
+"Supply chain": 1,
+"SAP S/4HANA": 1,
+"SAP": 1,
+"Change management": 1,
+"Excel": 1
+},
+"years": 5,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Manufacturing Planner and Scheduler II",
+"place": "Middletown, VA",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214131/manufacturing-planner-and-scheduler-ii/",
+"posted": "2026-12-23",
+"facts": {
+"skills": {
+"SAP S/4HANA": 1,
+"UAT": 1,
+"SAP": 1,
+"Power BI": 1,
+"Excel": 1,
+"Data modeling": 1
+},
+"years": 3,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Operator II, Manufacturing",
+"place": "Fremont, CA",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214130/operator-ii-manufacturing/",
+"posted": "2026-12-23",
+"facts": {
+"skills": {
+"Troubleshooting": 1,
+"Process improvement": 1,
+"SAFe": 1,
+"Lean": 1,
+"Excel": 1,
+"Oracle": 1,
+"React": 1
+},
+"years": 1,
+"degree": 0,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "Operator 1, Other Production",
+"place": "El Paso, TX",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214129/operator-1-other-production/",
+"posted": "2026-12-23",
+"facts": {
+"skills": {
+"GMP": 1,
+"Compliance": 1
+},
+"years": 5,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Material Handler -Shift 2",
+"place": "Frederick, MD",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214128/material-handler-shift-2/",
+"posted": "2026-12-23",
+"facts": {
+"skills": {
+"Customer service": 1,
+"Logistics": 0.5
+},
+"years": 0,
+"degree": 0,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "Inventory Control Coordinator",
+"place": "Dallas, TX",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214127/inventory-control-coordinator/",
+"posted": "2026-12-23",
+"facts": {
+"skills": {
+"Customer service": 1
+},
+"years": 0,
+"degree": 0,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "React JS Developer",
+"place": "Jersey City, NJ",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214126/react-js-developer/",
+"posted": "2026-12-23",
+"facts": {
+"skills": {
+"React": 2,
+"UI design": 1,
+"REST": 1,
+"Agile": 1
+},
+"years": 5,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Material Handler II",
+"place": "Chino, CA",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214125/material-handler-ii/",
+"posted": "2026-12-23",
+"facts": {
+"skills": {
+"SAFe": 1,
+"Supply chain": 1
+},
+"years": 0,
+"degree": 0,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "Equipment Services Technician",
+"place": "Plainville, MA",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214124/equipment-services-technician/",
+"posted": "2026-12-23",
+"facts": {
+"skills": {
+"NIST": 1,
+"Compliance": 1,
+"SAFe": 1,
+"Quality assurance": 1,
+"Excel": 1
+},
+"years": 3,
+"degree": 2,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "Engineering - Sys Integratn/Test Eng",
+"place": "Orlando, FL",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214122/engineering-sys-integratn-test-eng/",
+"posted": "2026-12-23",
+"facts": {
+"skills": {
+"Compliance": 1,
+"Technical writing": 1,
+"Troubleshooting": 1
+},
+"years": 3,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Field Engineer 4",
+"place": "Little Rock, AR",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214120/field-engineer-4/",
 "posted": "2026-12-23",
 "facts": {
 "skills": {},
@@ -5792,72 +6374,13 @@
 }
 },
 {
-"title": "Mechanical Engineering - Contractor - L5",
-"place": "Greenville, TX",
+"title": "Field Engineer 4",
+"place": "Omaha, NE",
 "portal": "IIC",
-"url": "https://www.iic.com/job-opening/214164/mechanical-engineering-contractor-l5/",
+"url": "https://www.iic.com/job-opening/214119/field-engineer-4/",
 "posted": "2026-12-23",
 "facts": {
-"skills": {
-"Project management": 1,
-"Process improvement": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": [
-"Mentions a security clearance"
-]
-}
-},
-{
-"title": "Mechanical Engineering - Contractor - L5",
-"place": "Greenville, TX",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214162/mechanical-engineering-contractor-l5/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Project management": 1,
-"Process improvement": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": [
-"Mentions a security clearance"
-]
-}
-},
-{
-"title": "Mechanical Engineering - Contractor - L5",
-"place": "Greenville, TX",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214160/mechanical-engineering-contractor-l5/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Troubleshooting": 1,
-"Project management": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": [
-"Mentions a security clearance"
-]
-}
-},
-{
-"title": "Mechanical Engineering - Contractor - L2",
-"place": "Waco, TX",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214158/mechanical-engineering-contractor-l2/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Process improvement": 1
-},
+"skills": {},
 "years": 0,
 "degree": 0,
 "equal": false,
@@ -5865,239 +6388,98 @@
 }
 },
 {
-"title": "Inventory Management - Contractor - C",
-"place": "Anaheim, CA",
+"title": "Composite Technician",
+"place": "Kinston, NC",
 "portal": "IIC",
-"url": "https://www.iic.com/job-opening/214156/inventory-management-contractor-c/",
+"url": "https://www.iic.com/job-opening/214117/composite-technician/",
+"posted": "2026-12-23",
+"facts": {
+"skills": {},
+"years": 2,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Light Industrial - Assembler",
+"place": "Oldsmar, FL",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214112/light-industrial-assembler/",
 "posted": "2026-12-23",
 "facts": {
 "skills": {
-"Inventory management": 2,
+"SAFe": 1,
+"Troubleshooting": 1
+},
+"years": 10,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Light Industrial - Assembler",
+"place": "Oldsmar, FL",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214111/light-industrial-assembler/",
+"posted": "2026-12-23",
+"facts": {
+"skills": {
+"SAFe": 1,
+"Quality assurance": 1
+},
+"years": 10,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Light Industrial - Assembler",
+"place": "Oldsmar, FL",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214109/light-industrial-assembler/",
+"posted": "2026-12-23",
+"facts": {
+"skills": {
+"SAFe": 1
+},
+"years": 10,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Operator 2, Warehouse Operations",
+"place": "Covington, GA",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214108/operator-2-warehouse-operations/",
+"posted": "2026-12-23",
+"facts": {
+"skills": {
+"SAFe": 1,
 "Logistics": 1
 },
-"years": 6,
+"years": 0,
+"degree": 0,
+"equal": true,
+"flags": []
+}
+},
+{
+"title": "Field Engineer 3",
+"place": "Tampa, FL",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214106/field-engineer-3/",
+"posted": "2026-12-23",
+"facts": {
+"skills": {},
+"years": 0,
 "degree": 1,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Software Engineering - Contractor - L1",
-"place": "Waco, TX",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214157/software-engineering-contractor-l1/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Compliance": 1,
-"Java": 1,
-"Python": 1,
-"C++": 1
-},
-"years": 0,
-"degree": 0,
 "equal": false,
 "flags": []
-}
-},
-{
-"title": "Inventory Management - Contractor - C",
-"place": "Anaheim, CA",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214152/inventory-management-contractor-c/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Inventory management": 2,
-"Compliance": 1,
-"Logistics": 1
-},
-"years": 6,
-"degree": 1,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Mechanical Engineering - Contractor - L5",
-"place": "Greenville, TX",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214153/mechanical-engineering-contractor-l5/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Project management": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": [
-"Mentions a security clearance"
-]
-}
-},
-{
-"title": "Mechanical Engineering - Contractor - L5",
-"place": "Waco, TX",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214154/mechanical-engineering-contractor-l5/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Project management": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Mechanical Engineering - Contractor - L5",
-"place": "Greenville, TX",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214149/mechanical-engineering-contractor-l5/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Project management": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": [
-"Mentions a security clearance"
-]
-}
-},
-{
-"title": "Mechanical Engineering - Contractor - L5",
-"place": "Greenville, TX",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214151/mechanical-engineering-contractor-l5/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Project management": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": [
-"Mentions a security clearance"
-]
-}
-},
-{
-"title": "IT Project Management - Contractor - L5",
-"place": "Camden, NJ",
-"portal": "IIC",
-"url": "https://www.iic.com/job-opening/214147/it-project-management-contractor-l5/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Project management": 2,
-"Agile": 1,
-"Waterfall": 1,
-"Compliance": 1,
-"Risk management": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": [
-"Mentions a security clearance"
-]
-}
-},
-{
-"title": "Systems Development Engineer",
-"place": "Austin, TX",
-"portal": "INSPYR Solutions",
-"url": "https://www.inspyrsolutions.com/job/26-161142-systems-development-engineer-austin-tx/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Linux": 1,
-"Troubleshooting": 1,
-"Python": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": [
-"Mentions US citizenship"
-]
-}
-},
-{
-"title": "Integration Engineer",
-"place": "Vienna, VA",
-"portal": "INSPYR Solutions",
-"url": "https://www.inspyrsolutions.com/job/26-161194-integration-engineer-vienna-va/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Kafka": 1,
-"Troubleshooting": 1,
-"OpenShift": 1,
-"CI/CD": 1,
-"Kubernetes": 1
-},
-"years": 5,
-"degree": 0,
-"equal": false,
-"flags": [
-"Mentions US citizenship"
-]
-}
-},
-{
-"title": "Software Engineer III",
-"place": "Sunnyvale, CA",
-"portal": "INSPYR Solutions",
-"url": "https://www.inspyrsolutions.com/job/26-161190-software-engineer-iii-sunnyvale-ca/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Machine learning": 1,
-"C++": 1,
-"Python": 1,
-"Troubleshooting": 1,
-"Linux": 1,
-"PyTorch": 0.5
-},
-"years": 5,
-"degree": 2,
-"equal": false,
-"flags": [
-"Mentions US citizenship"
-]
-}
-},
-{
-"title": "Program Manager III",
-"place": "Menlo Park, CA",
-"portal": "INSPYR Solutions",
-"url": "https://www.inspyrsolutions.com/job/26-161189-program-manager-iii-menlo-park-ca/",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Supply chain": 1,
-"Financial reporting": 1,
-"Procurement": 1,
-"Program management": 1,
-"Excel": 1,
-"Requirements gathering": 1,
-"Logistics": 1,
-"Forecasting": 1
-},
-"years": 3,
-"degree": 2,
-"equal": true,
-"flags": [
-"Mentions US citizenship"
-]
 }
 },
 {
@@ -6181,29 +6563,6 @@
 "facts": null
 },
 {
-"title": "Senior Scientist – Pharmaceutical Formulation & Process Development",
-"place": "",
-"portal": "Yoh",
-"url": "https://jobs.yoh.com/job-details/senior-scientist-%E2%80%93-pharmaceutical-formulation-process-development-in-rd-jobs-1843076",
-"posted": "2026-12-23",
-"facts": {
-"skills": {
-"Troubleshooting": 1,
-"GMP": 1,
-"Quality assurance": 1,
-"Data analysis": 1,
-"SAFe": 0.5,
-"Recruiting": 0.5
-},
-"years": 0,
-"degree": 4,
-"equal": false,
-"flags": [
-"May not sponsor visas"
-]
-}
-},
-{
 "title": "Network Engineer / W2 Contract / Remote",
 "place": "New York, NY",
 "portal": "Motion Recruitment",
@@ -6276,136 +6635,6 @@
 "degree": 0,
 "equal": true,
 "flags": []
-}
-},
-{
-"title": "PowerPoint Presentation Designer",
-"place": "",
-"portal": "Matlen Silver",
-"url": "https://matlensilver.com/job/powerpoint-presentation-designer/",
-"posted": "2026-12-22",
-"facts": {
-"skills": {},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Infrastructure Vulnerability Remediation Coordinators (Chandler)",
-"place": "Chandler, AZ",
-"portal": "Matlen Silver",
-"url": "https://matlensilver.com/job/infrastructure-vulnerability-remediation-coordinators-chandler-61654585/",
-"posted": "2026-12-22",
-"facts": {
-"skills": {
-"Networking": 1,
-"Firewalls": 1,
-"Change management": 1,
-"Troubleshooting": 1,
-"AWS": 0.5,
-"GCP": 0.5,
-"Azure": 0.5,
-"Ansible": 0.5,
-"PowerShell": 0.5,
-"Python": 0.5,
-"OpenShift": 0.5,
-"Kubernetes": 0.5,
-"ITIL": 0.5
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Application Service Delivery Manager",
-"place": "Fort Mill, SC",
-"portal": "Compunnel",
-"url": "https://staffline.compunnel.com/Support/UploadResume?JobId=J3TvF2rBOlSntL4rUzb3ug%3d%3d&Source=4414&EntityGroup=2321",
-"posted": "2026-12-22",
-"facts": null
-},
-{
-"title": "Senior SDET / Test Engineer React Environment",
-"place": "Austin, TX",
-"portal": "Compunnel",
-"url": "https://staffline.compunnel.com/Support/UploadResume?JobId=OSMqtatXxKBTqYno7X6GFA%3d%3d&Source=4414&EntityGroup=2321",
-"posted": "2026-12-22",
-"facts": null
-},
-{
-"title": "Gen AI Architect",
-"place": "Plano, TX",
-"portal": "Compunnel",
-"url": "https://staffline.compunnel.com/Support/UploadResume?JobId=1QgS9KcWOaqkFUC5ckU1uw%3d%3d&Source=4414&EntityGroup=2321",
-"posted": "2026-12-22",
-"facts": null
-},
-{
-"title": "Semantic Layer & Ontology Lead",
-"place": "Houston, TX",
-"portal": "Compunnel",
-"url": "https://staffline.compunnel.com/Support/UploadResume?JobId=pVRY7SriTwgWGh9nhcr1bQ%3d%3d&Source=4414&EntityGroup=2321",
-"posted": "2026-12-22",
-"facts": null
-},
-{
-"title": "GMS Application Developer Grid",
-"place": "Taylor, TX",
-"portal": "Compunnel",
-"url": "https://staffline.compunnel.com/Support/UploadResume?JobId=bW3ttMva7lEAcNpgPEN9sw%3d%3d&Source=4414&EntityGroup=2321",
-"posted": "2026-12-22",
-"facts": null
-},
-{
-"title": "ETL Tester/ QA Test Automation Lead",
-"place": "Columbus, OH",
-"portal": "Compunnel",
-"url": "https://staffline.compunnel.com/Support/UploadResume?JobId=95yqfzt3hL0K%2fCTvrsDr9A%3d%3d&Source=4414&EntityGroup=2321",
-"posted": "2026-12-22",
-"facts": null
-},
-{
-"title": "ETL Developer",
-"place": "Columbus, OH",
-"portal": "Compunnel",
-"url": "https://staffline.compunnel.com/Support/UploadResume?JobId=QXNkRB4j%2fZjrz1uU28TnOg%3d%3d&Source=4414&EntityGroup=2321",
-"posted": "2026-12-22",
-"facts": null
-},
-{
-"title": "Labeling Technician / Contract / Onsite / Foster City, CA",
-"place": "Foster City, CA",
-"portal": "Motion Recruitment",
-"url": "https://motionrecruitment.com/tech-jobs/foster-city/contract/labeling-technician-contract-onsite-foster-city-ca/897073",
-"posted": "2026-12-22",
-"facts": {
-"skills": {},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Residence Life Operations Coordinator / Contract / Onsite / Chicago, IL",
-"place": "Chicago, IL",
-"portal": "Motion Recruitment",
-"url": "https://motionrecruitment.com/tech-jobs/chicago/contract/residence-life-operations-coordinator-contract-onsite-chicago-il/897085",
-"posted": "2026-12-22",
-"facts": {
-"skills": {
-"Logistics": 1
-},
-"years": 0,
-"degree": 2,
-"equal": true,
-"flags": [
-"May not sponsor visas"
-]
 }
 },
 {
@@ -7050,39 +7279,6 @@
 }
 },
 {
-"title": "TS/SCI cleared DevOps Engineer",
-"place": "",
-"portal": "Clearbridge",
-"url": "https://clearbridgetech.com/job/ts-sci-cleared-devops-engineer-19460/",
-"posted": null,
-"facts": {
-"skills": {
-"DevOps": 2,
-"OAuth": 1,
-"Kubernetes": 1,
-"S3": 1,
-"DNS": 1,
-"Troubleshooting": 1,
-"Networking": 1,
-"Firewalls": 1,
-"Unix": 1,
-"Linux": 1,
-"Bash": 1,
-"Python": 1,
-"OpenShift": 1,
-"Docker": 1,
-"Project management": 1,
-"LLM": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": [
-"Mentions a security clearance"
-]
-}
-},
-{
 "title": "TS/SCI cleared Hardware, Mechanical Power Engineer",
 "place": "",
 "portal": "Clearbridge",
@@ -7134,25 +7330,6 @@
 "skills": {
 "Troubleshooting": 1,
 "Technical writing": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": [
-"Mentions a security clearance"
-]
-}
-},
-{
-"title": "TS-SCI Cleared Unified Comms Engineer",
-"place": "",
-"portal": "Clearbridge",
-"url": "https://clearbridgetech.com/job/ts-sci-cleared-unified-comms-engineer-19451/",
-"posted": null,
-"facts": {
-"skills": {
-"Troubleshooting": 1,
-"Cisco": 1
 },
 "years": 0,
 "degree": 0,
@@ -7281,42 +7458,6 @@
 }
 },
 {
-"title": "TS-SCI Cleared Systems Engineer",
-"place": "",
-"portal": "Clearbridge",
-"url": "https://clearbridgetech.com/job/ts-sci-cleared-systems-engineer-19446/",
-"posted": null,
-"facts": {
-"skills": {
-"Linux": 1,
-"VMware": 1,
-"Hyper-V": 1,
-"Docker": 1,
-"Bash": 1,
-"Python": 1,
-"PowerShell": 1,
-"Active Directory": 1,
-"DNS": 1,
-"DevOps": 1,
-"Troubleshooting": 1,
-"Networking": 1,
-"Ansible": 0.5,
-"Terraform": 0.5,
-"PostgreSQL": 0.5,
-"SQL Server": 0.5,
-"Jira": 0.5,
-"ServiceNow": 0.5
-},
-"years": 8,
-"degree": 0,
-"equal": false,
-"flags": [
-"Mentions a security clearance",
-"Local candidates only"
-]
-}
-},
-{
 "title": "TS/SCI cleared Sr. Network WAN Engineer",
 "place": "",
 "portal": "Clearbridge",
@@ -7332,26 +7473,6 @@
 "SD-WAN": 1
 },
 "years": 15,
-"degree": 2,
-"equal": false,
-"flags": [
-"Mentions a security clearance"
-]
-}
-},
-{
-"title": "TS-SCI Cleared Deployment Engineer",
-"place": "",
-"portal": "Clearbridge",
-"url": "https://clearbridgetech.com/job/ts-sci-cleared-deployment-engineer-19444/",
-"posted": null,
-"facts": {
-"skills": {
-"Troubleshooting": 1,
-"Logistics": 1,
-"Technical support": 1
-},
-"years": 12,
 "degree": 2,
 "equal": false,
 "flags": [
@@ -7519,29 +7640,6 @@
 "Ansible": 1,
 "Git": 1,
 "Test automation": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": [
-"Mentions a security clearance"
-]
-}
-},
-{
-"title": "TS/SCI cleared Senior Network Engineer",
-"place": "",
-"portal": "Clearbridge",
-"url": "https://clearbridgetech.com/job/ts-sci-cleared-senior-network-engineer-19437/",
-"posted": null,
-"facts": {
-"skills": {
-"Networking": 1,
-"Requirements gathering": 1,
-"Troubleshooting": 1,
-"Cisco": 0.5,
-"Firewalls": 0.5,
-"SD-WAN": 0.5
 },
 "years": 0,
 "degree": 0,
@@ -7811,258 +7909,111 @@
 }
 },
 {
-"title": "MANUFACTURING TECHNICIAN - AUSTIN, TEXAS $500 Sign on Bonus and $500 more after completing 100 days",
-"place": "",
-"portal": "Yoh",
-"url": "https://jobs.yoh.com/job-details/manufacturing-technician-austin-texas-500-sign-on-bonus-and-500-more-after-completing-100-days-in-manufacturing-production-jobs-1731457",
+"title": "Director of Sales, Cloud Services",
+"place": "Billerica, MA",
+"portal": "Clearbridge",
+"url": "https://clearbridgetech.com/job/director-of-sales-cloud-services-19407/",
 "posted": null,
 "facts": {
 "skills": {
-"Recruiting": 1,
-"SAFe": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "AI ENGINEER",
-"place": "",
-"portal": "Harnham",
-"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-ai-engineer-new-york/",
-"posted": null,
-"facts": {
-"skills": {
-"Python": 1,
+"VMware": 1,
+"GCP": 1,
+"Oracle": 1,
+"AWS": 1,
 "Azure": 1,
-"UAT": 1,
-"BigQuery": 1,
+"Account management": 1,
+"Salesforce CRM": 1
+},
+"years": 3,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Secret Cleared Red Hat OpenShift Platform 4 Deployment Consultant",
+"place": "Charleston, SC",
+"portal": "Clearbridge",
+"url": "https://clearbridgetech.com/job/secret-cleared-red-hat-openshift-platform-4-deployment-consultant-19389/",
+"posted": null,
+"facts": {
+"skills": {
+"Linux": 2,
+"OpenShift": 2
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": [
+"Mentions a security clearance"
+]
+}
+},
+{
+"title": "Secret Cleared Red Hat Ansible Automation Platform Consultant",
+"place": "Charleston, SC",
+"portal": "Clearbridge",
+"url": "https://clearbridgetech.com/job/secret-cleared-red-hat-ansible-automation-platform-consultant-19388/",
+"posted": null,
+"facts": {
+"skills": {
+"Ansible": 2,
+"Linux": 2
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": [
+"Mentions a security clearance"
+]
+}
+},
+{
+"title": "Technical Planner",
+"place": "Indianapolis, IN",
+"portal": "Clearbridge",
+"url": "https://clearbridgetech.com/job/technical-planner-19379/",
+"posted": null,
+"facts": {
+"skills": {
+"Supply chain": 1,
+"Program management": 1,
+"Forecasting": 0.5,
+"SAP S/4HANA": 1,
+"Agile": 1
+},
+"years": 5,
+"degree": 2,
+"equal": false,
+"flags": [
+"Mentions US citizenship",
+"Mentions a security clearance"
+]
+}
+},
+{
+"title": ".Net Full Stack Developer",
+"place": "San Francisco, CA",
+"portal": "Clearbridge",
+"url": "https://clearbridgetech.com/job/net-full-stack-developer-19374/",
+"posted": null,
+"facts": {
+"skills": {
+".NET": 2,
 "SQL": 1,
-"Stakeholder management": 1,
-"Generative AI": 1,
-"Product management": 1,
-"Snowflake": 1
-},
-"years": 2,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "MACHINE LEARNING ENGINEER",
-"place": "",
-"portal": "Harnham",
-"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-machine-learning-engineer-new-york-2/",
-"posted": null,
-"facts": {
-"skills": {
-"Machine learning": 2,
-"GCP": 1,
-"LLM": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "DATA SCIENTIST",
-"place": "",
-"portal": "Harnham",
-"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-data-scientist-new-york-2/",
-"posted": null,
-"facts": {
-"skills": {
-"Machine learning": 1,
-"Python": 1,
-"SQL": 1,
-"Statistics": 1,
-"NumPy": 1,
-"scikit-learn": 1,
-"Pandas": 1,
-"Forecasting": 1,
-"UAT": 1,
-"BigQuery": 1,
-"Stakeholder management": 1,
-"Generative AI": 1,
-"Product management": 1,
-"Snowflake": 1
-},
-"years": 2,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "PROJECT MANAGER",
-"place": "",
-"portal": "Harnham",
-"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-project-manager-usa/",
-"posted": null,
-"facts": {
-"skills": {
-"Agile": 1,
-"Jira": 1,
-"Forecasting": 1,
-"Salesforce": 1,
-"Machine learning": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "AI ENGINEER",
-"place": "",
-"portal": "Harnham",
-"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-ai-engineer-new-york-4/",
-"posted": null,
-"facts": {
-"skills": {
-"Python": 1,
-"LLM": 1,
-"Azure": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "MACHINE LEARNING ENGINEER",
-"place": "",
-"portal": "Harnham",
-"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-machine-learning-engineer-new-york-3/",
-"posted": null,
-"facts": {
-"skills": {
-"Machine learning": 2,
-"GCP": 1,
-"LLM": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "AI ENGINEER",
-"place": "",
-"portal": "Harnham",
-"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-ai-engineer-new-york-2/",
-"posted": null,
-"facts": {
-"skills": {
-"Python": 1,
-"Troubleshooting": 1,
+"REST": 1,
+"Entity Framework": 1,
+"jQuery": 1,
+"CSS": 1,
+"Bootstrap": 1,
+"JavaScript": 1,
+"Active Directory": 1,
+"Azure DevOps": 1,
 "Azure": 1,
-"Auditing": 1
+"Snowflake": 1,
+"SQL Server": 1
 },
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "AI ENGINEER",
-"place": "",
-"portal": "Harnham",
-"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-ai-engineer-new-york-3/",
-"posted": null,
-"facts": {
-"skills": {
-"Python": 1,
-"LLM": 1,
-"Azure": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "ML ENGINEER (REINFORCEMENT LEARNING)",
-"place": "",
-"portal": "Harnham",
-"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-ml-engineer-reinforcement-learning-new-york/",
-"posted": null,
-"facts": {
-"skills": {
-"Machine learning": 1,
-"Quality assurance": 1,
-"GCP": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "PROJECT MANAGER",
-"place": "",
-"portal": "Harnham",
-"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-project-manager-new-york/",
-"posted": null,
-"facts": {
-"skills": {
-"Forecasting": 1,
-"Agile": 1,
-"Jira": 1,
-"Salesforce": 1,
-"Stakeholder management": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "DATABASE ENGINEER",
-"place": "",
-"portal": "Harnham",
-"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-database-engineer-new-york/",
-"posted": null,
-"facts": {
-"skills": {
-"PostgreSQL": 1,
-"SQL": 1,
-"CI/CD": 1,
-"Terraform": 1,
-"Ansible": 1,
-"GCP": 1,
-"Jenkins": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "DATA SCIENTIST (ADVERTISING MEASUREMENT & EXPERIMENTATION)",
-"place": "",
-"portal": "Harnham",
-"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-data-scientist-advertising-measurement-experimentation-new-york/",
-"posted": null,
-"facts": {
-"skills": {
-"Python": 1,
-"SQL": 1
-},
-"years": 0,
+"years": 10,
 "degree": 0,
 "equal": false,
 "flags": []
