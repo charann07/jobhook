@@ -1,5 +1,5 @@
 {
-"collected": "2027-01-01T18:14+00:00",
+"collected": "2027-01-02T16:56+00:00",
 "portals": [
 {
 "name": "Apex Systems",
@@ -138,7 +138,7 @@
 "name": "IIC",
 "url": "https://www.iic.com/current-openings",
 "on": true,
-"count": 29,
+"count": 30,
 "message": ""
 },
 {
@@ -376,8 +376,8 @@
 "name": "Harnham",
 "url": "https://www.harnham.com/job-search/?_location=united-states&_job_type=contract",
 "on": true,
-"count": 0,
-"message": "Found no jobs. Open it yourself to check"
+"count": 12,
+"message": ""
 },
 {
 "name": "SysMind",
@@ -390,7 +390,7 @@
 "name": "Eclaro",
 "url": "https://www.careers-eclaro.com/job-search?country_code=US",
 "on": true,
-"count": 47,
+"count": 44,
 "message": "Read the first 10 pages only"
 }
 ],
@@ -1220,29 +1220,246 @@
 }
 },
 {
-"title": "Senior Software Engineer, SAP BTP Integrations",
-"place": "Englewood Cliffs, NJ",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001s6tjea0-senior-software-engineer-sap-btp-integrations-englewood-cliffs-new-jersey/",
-"posted": "2027-01-01",
+"title": "Talent Acquisition & Learning Specialist, $95K-$110K, Arlington",
+"place": "Arlington, VA",
+"portal": "Beacon Hill",
+"url": "https://bhsg.com/jobs/job/a1485074dc-perm_1798900471-talent-acquisition-learning-specialist-95k-110k-arlington-arlington-virginia/",
+"posted": "2027-01-02",
 "facts": {
 "skills": {
-"SAP": 2,
+"Recruiting": 2,
 "Workday": 1,
-"SAP S/4HANA": 1,
-"Payroll": 1,
-"UAT": 1,
-"SOAP": 1,
-"REST": 1,
-"Troubleshooting": 1,
-"Procurement": 1,
-"General ledger": 1,
-"Tax": 1,
-"Accounts payable": 1
+"Compliance": 1
 },
 "years": 6,
 "degree": 2,
-"equal": true,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Program Manager (Transportation Management Systems)",
+"place": "",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001ug65eac-program-manager-transportation-management-systems-atlanta-georgia/",
+"posted": "2027-01-02",
+"facts": {
+"skills": {
+"SAP": 1,
+"Scrum": 1,
+"Agile": 1,
+"Program management": 1,
+"SDLC": 1,
+"Jira": 1,
+"Change management": 1,
+"Logistics": 1,
+"Risk management": 1,
+"Stakeholder management": 1,
+"Supply chain": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Senior Software Engineer – Data Intelligence",
+"place": "Charlotte, NC",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001txo1eag-senior-software-engineer-data-intelligence-charlotte-north-carolina/",
+"posted": "2027-01-02",
+"facts": {
+"skills": {
+"Machine learning": 1,
+"ETL": 1,
+"Test automation": 1,
+"Troubleshooting": 1,
+"Python": 1,
+"SQL": 1,
+"CI/CD": 1,
+"S3": 0.5,
+"DynamoDB": 0.5,
+"AWS": 0.5,
+"Data warehousing": 0.5,
+"Snowflake": 0.5,
+"Kafka": 0.5,
+"Neo4j": 0.5,
+"RAG": 0.5,
+"Terraform": 0.5,
+"TypeScript": 0.5,
+"Cybersecurity": 0.5
+},
+"years": 4,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Senior Transportation Engineer",
+"place": "Lansing, MI",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001tyiteaw-senior-transportation-engineer-lansing-michigan/",
+"posted": "2027-01-02",
+"facts": {
+"skills": {
+"Compliance": 1,
+"Technical support": 1,
+"Excel": 1
+},
+"years": 10,
+"degree": 2,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Remediation PM",
+"place": "Franklin, TN",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001u0tfeas-remediation-pm-franklin-tennessee/",
+"posted": "2027-01-02",
+"facts": {
+"skills": {
+"Project management": 1,
+"Stakeholder management": 1,
+"Supply chain": 0.5,
+"Salesforce": 0.5
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Snowflake Data Engineer",
+"place": "Washington, DC",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001taifeac-snowflake-data-engineer-washington-dc/",
+"posted": "2027-01-02",
+"facts": {
+"skills": {
+"Snowflake": 2,
+"Data pipelines": 1,
+"ETL": 1,
+"SQL": 1,
+"Data modeling": 1,
+"AWS": 0.5,
+"Python": 0.5
+},
+"years": 3,
+"degree": 0,
+"equal": false,
+"flags": [
+"May not sponsor visas"
+]
+}
+},
+{
+"title": "Senior .NET Core Developer",
+"place": "Louisville, KY",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001u5jrea0-senior-net-core-developer-louisville-kentucky/",
+"posted": "2027-01-02",
+"facts": {
+"skills": {
+".NET": 2,
+"C#": 1,
+"REST": 1,
+"Troubleshooting": 1,
+"CI/CD": 1,
+"Test automation": 1,
+"Prompt engineering": 1,
+"GitHub": 1,
+"SAFe": 1,
+"Agile": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Senior Cloud Infrastructure Design Engineer",
+"place": "Louisville, KY",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001u79xeac-senior-cloud-infrastructure-design-engineer-louisville-kentucky/",
+"posted": "2027-01-02",
+"facts": {
+"skills": {
+"Accessibility": 1,
+".NET": 1,
+"PostgreSQL": 1,
+"Databricks": 1,
+"MongoDB": 1,
+"CI/CD": 1,
+"SAFe": 1,
+"Agile": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Sr. Software Engineer (GKE)",
+"place": "Grand Rapids, MI",
+"portal": "Brooksource",
+"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001usnteag-sr-software-engineer-gke-grand-rapids-michigan/",
+"posted": "2027-01-02",
+"facts": {
+"skills": {
+"Kubernetes": 2,
+"JavaScript": 1,
+"TypeScript": 1,
+"C#": 1,
+".NET": 1,
+"Test automation": 1,
+"GitHub": 1,
+"CI/CD": 1,
+"REST": 1,
+"Next.js": 0.5,
+"React": 0.5
+},
+"years": 5,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "App Governance and Automation Lead",
+"place": "Jersey City, NJ",
+"portal": "IIC",
+"url": "https://www.iic.com/job-opening/214332/app-governance-and-automation-lead/",
+"posted": "2027-01-02",
+"facts": {
+"skills": {
+"Compliance": 1
+},
+"years": 8,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Receptionist",
+"place": "Nashville, TN",
+"portal": "Beacon Hill",
+"url": "https://bhsg.com/jobs/job/1485833_1798821502-receptionist-nashville-tennessee/",
+"posted": "2027-01-01",
+"facts": {
+"skills": {
+"Customer service": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
 "flags": []
 }
 },
@@ -1685,6 +1902,63 @@
 }
 },
 {
+"title": "Staff Accountant",
+"place": "Washington, DC",
+"portal": "Beacon Hill",
+"url": "https://bhsg.com/jobs/job/f3756781-hb_1798748434-staff-accountant-washington-district-of-columbia/",
+"posted": "2026-12-31",
+"facts": {
+"skills": {
+"Financial reporting": 1,
+"General ledger": 1,
+"Compliance": 1,
+"Accounts payable": 1,
+"Accounts receivable": 1,
+"GAAP": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Legal Billing Manager",
+"place": "Los Angeles, CA",
+"portal": "Beacon Hill",
+"url": "https://bhsg.com/jobs/job/3948767_1798746501-legal-billing-manager-los-angeles-california/",
+"posted": "2026-12-31",
+"facts": {
+"skills": {
+"Compliance": 1,
+"Accounts receivable": 1,
+"Excel": 0.5
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Accounts Payable Clerk",
+"place": "Los Angeles, CA",
+"portal": "Beacon Hill",
+"url": "https://bhsg.com/jobs/job/8947676_1798746223-accounts-payable-clerk-los-angeles-california/",
+"posted": "2026-12-31",
+"facts": {
+"skills": {
+"Accounts payable": 2,
+"General ledger": 1,
+"Excel": 1
+},
+"years": 2,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
 "title": "Tax Preparer",
 "place": "Alpharetta, GA",
 "portal": "Beacon Hill",
@@ -1783,6 +2057,52 @@
 }
 },
 {
+"title": "Legal Assistant/Paralegal – Estate Planning & Elder Law",
+"place": "New Hyde Park, NY",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/legal-assistant/paralegal-%E2%80%93-estate-planning-&-elder-law-new-hyde-park-ny-us?id=W3GEXT-64900",
+"posted": "2026-12-31",
+"facts": {
+"skills": {},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "Litigation Attorney",
+"place": "Fair Lawn, NJ",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/litigation-attorney-fair-lawn-nj-us?id=W3GEXT-51535",
+"posted": "2026-12-31",
+"facts": {
+"skills": {},
+"years": 3,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "HVAC Technician",
+"place": "District Heights, MD",
+"portal": "W3Global",
+"url": "https://www.w3global.com/job-openings/job/hvac-technician-district-heights-md-us?id=W3GEXT-65873",
+"posted": "2026-12-31",
+"facts": {
+"skills": {
+"Troubleshooting": 0.5,
+"Customer service": 0.5,
+"SAFe": 0.5
+},
+"years": 3,
+"degree": 0,
+"equal": true,
+"flags": []
+}
+},
+{
 "title": "Litigation Attorney",
 "place": "Fair Lawn, NJ",
 "portal": "W3Global",
@@ -1805,76 +2125,6 @@
 "facts": {
 "skills": {},
 "years": 3,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Agentic AI Product Lead",
-"place": "Houston, TX",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001s8wjeak-agentic-ai-product-lead-houston-texas/",
-"posted": "2026-12-31",
-"facts": {
-"skills": {
-"Business analysis": 0.5,
-"Azure": 0.5,
-"GitHub": 0.5,
-"Generative AI": 0.5,
-"Stakeholder management": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Senior Software Engineer – AI Platform Reliability",
-"place": "Charlotte, NC",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001sagneao-senior-software-engineer-ai-platform-reliability-charlotte-north-carolina/",
-"posted": "2026-12-31",
-"facts": {
-"skills": {
-"SRE": 1,
-"React": 1,
-"DevOps": 1,
-"AWS": 1,
-"Incident response": 1,
-"Node.js": 1,
-"Python": 1,
-"Terraform": 1,
-"Splunk": 1,
-"Datadog": 1,
-"Dynatrace": 1,
-"CI/CD": 1,
-"LangChain": 0.5,
-"Salesforce": 0.5
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": [
-"May not sponsor visas",
-"W2 only"
-]
-}
-},
-{
-"title": "Project Manager",
-"place": "",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001tiqbeag-project-manager-green-bay-wisconsin/",
-"posted": "2026-12-31",
-"facts": {
-"skills": {
-"Cybersecurity": 1,
-"Project management": 1,
-"ServiceNow": 1
-},
-"years": 5,
 "degree": 0,
 "equal": false,
 "flags": []
@@ -2009,86 +2259,6 @@
 "years": 3,
 "degree": 2,
 "equal": false,
-"flags": []
-}
-},
-{
-"title": "Litigation Paralegal – Mass Tort & Complex Litigatuion",
-"place": "Chicago, IL",
-"portal": "Beacon Hill",
-"url": "https://bhsg.com/jobs/job/l01815mmk_1798655902-litigation-paralegal-mass-tort-complex-litigatuion-chicago-illinois/",
-"posted": "2026-12-30",
-"facts": {
-"skills": {
-"Compliance": 1
-},
-"years": 3,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Legal Billing Specialist",
-"place": "Chicago, IL",
-"portal": "Beacon Hill",
-"url": "https://bhsg.com/jobs/job/f1466489-bar_1798654746-legal-billing-specialist-chicago-illinois/",
-"posted": "2026-12-30",
-"facts": {
-"skills": {
-"Compliance": 1,
-"Excel": 1
-},
-"years": 3,
-"degree": 2,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Legal Billing Specialist",
-"place": "Chicago, IL",
-"portal": "Beacon Hill",
-"url": "https://bhsg.com/jobs/job/f1466489-bar_1798654554-legal-billing-specialist-chicago-illinois/",
-"posted": "2026-12-30",
-"facts": {
-"skills": {
-"Compliance": 1,
-"Excel": 1
-},
-"years": 3,
-"degree": 2,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Senior Billing Specialist",
-"place": "Chicago, IL",
-"portal": "Beacon Hill",
-"url": "https://bhsg.com/jobs/job/f1457890-bar_1798654511-senior-billing-specialist-chicago-illinois/",
-"posted": "2026-12-30",
-"facts": {
-"skills": {
-"Excel": 0.5
-},
-"years": 0,
-"degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Trademark Legal Assistant",
-"place": "Denver, CO",
-"portal": "Beacon Hill",
-"url": "https://bhsg.com/jobs/job/l01485701-cce_1798647331-trademark-legal-assistant-denver-colorado/",
-"posted": "2026-12-30",
-"facts": {
-"skills": {},
-"years": 5,
-"degree": 2,
-"equal": true,
 "flags": []
 }
 },
@@ -3036,89 +3206,6 @@
 }
 },
 {
-"title": "Civil Engineering AutoCAD Technician",
-"place": "South Bend, IN",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/civil-engineering-autocad-technician-south-bend-in-us?id=W3GEXT-65260",
-"posted": "2026-12-30",
-"facts": {
-"skills": {
-"Compliance": 0.5,
-"AutoCAD": 2,
-"Revit": 0.5
-},
-"years": 0,
-"degree": 1,
-"equal": true,
-"flags": []
-}
-},
-{
-"title": "Quality Control Engineer",
-"place": "Manitowoc, WI",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/quality-control-engineer-manitowoc-wi-us?id=W3GEXT-65544",
-"posted": "2026-12-30",
-"facts": {
-"skills": {
-"Excel": 0.5
-},
-"years": 0,
-"degree": 1,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Tax Specialist",
-"place": "Oklahoma City, OK",
-"portal": "W3Global",
-"url": "https://www.w3global.com/job-openings/job/tax-specialist-oklahoma-city-ok-us?id=W3GEXT-65579",
-"posted": "2026-12-30",
-"facts": {
-"skills": {
-"Tax": 2
-},
-"years": 3,
-"degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Principal Software Engineer",
-"place": "Charlotte, NC",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001stijeak-principal-software-engineer-charlotte-north-carolina/",
-"posted": "2026-12-30",
-"facts": {
-"skills": {
-"React Native": 1,
-"Node.js": 1,
-"React": 1,
-"JavaScript": 1,
-"TypeScript": 1,
-"Microservices": 1,
-"Accessibility": 1,
-"DevOps": 1,
-"CI/CD": 1,
-"Test automation": 1,
-"REST": 1,
-"Agile": 1,
-"LLM": 0.5,
-"Generative AI": 0.5,
-"AWS": 0.5,
-"Azure": 0.5,
-"Docker": 0.5,
-"Kubernetes": 0.5
-},
-"years": 8,
-"degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
 "title": "Spec 1, Marketing Communication & Digital Marketing",
 "place": "Irvine, CA",
 "portal": "IIC",
@@ -4004,69 +4091,6 @@
 }
 },
 {
-"title": "Proactive Salesforce Developer",
-"place": "McLean, VA",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001spaneag-proactive-salesforce-developer-mclean-virginia/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Business analysis": 1,
-"Salesforce": 2,
-"Requirements gathering": 1,
-"UAT": 1
-},
-"years": 3,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Senior Project Coordinator",
-"place": "Quincy, MA",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001satheao-senior-project-coordinator-quincy-massachusetts/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"Waterfall": 1,
-"Agile": 1,
-"Jira": 1,
-"Business analysis": 1,
-"Project management": 1,
-"Budgeting": 1,
-"Excel": 0.5,
-"Scrum": 0.5,
-"Product management": 0.5
-},
-"years": 3,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "PBM Test Strategy Lead (Senior Test Architect / Quality Engineering Leader)",
-"place": "Newton, MA",
-"portal": "Brooksource",
-"url": "https://jobs.brooksource.com/jobs/job/a1wcv000001soaneac-pbm-test-strategy-lead-senior-test-architect-quality-engineering-leader-newton-massachusetts/",
-"posted": "2026-12-28",
-"facts": {
-"skills": {
-"SDLC": 1,
-"Requirements gathering": 1,
-"Quality assurance": 1,
-"CI/CD": 1,
-"Test automation": 1
-},
-"years": 0,
-"degree": 0,
-"equal": false,
-"flags": []
-}
-},
-{
 "title": "Material Handler",
 "place": "Indianapolis, IN",
 "portal": "IIC",
@@ -4514,59 +4538,6 @@
 "url": "https://staffline.compunnel.com/Support/UploadResume?JobId=b0IKkqJ%2fYNXxZa6CGD4n5g%3d%3d&Source=4414&EntityGroup=2321",
 "posted": "2026-12-27",
 "facts": null
-},
-{
-"title": "Program Manager",
-"place": "Tarrytown, NY",
-"portal": "Eclaro",
-"url": "https://www.careers-eclaro.com/job/6638/program_manager",
-"posted": "2026-12-25",
-"facts": {
-"skills": {
-"Program management": 1,
-"Project management": 1,
-"Compliance": 1
-},
-"years": 8,
-"degree": 2,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Medical Information Associate",
-"place": "Tarrytown, NY",
-"portal": "Eclaro",
-"url": "https://www.careers-eclaro.com/job/6633/medical_information_associate",
-"posted": "2026-12-25",
-"facts": {
-"skills": {
-"Data analysis": 1,
-"Compliance": 1
-},
-"years": 0,
-"degree": 4,
-"equal": false,
-"flags": []
-}
-},
-{
-"title": "Scientist III",
-"place": "Tarrytown, NY",
-"portal": "Eclaro",
-"url": "https://www.careers-eclaro.com/job/6617/scientist_iii",
-"posted": "2026-12-25",
-"facts": {
-"skills": {
-"Data analysis": 1,
-"Excel": 1,
-"Compliance": 1
-},
-"years": 1,
-"degree": 2,
-"equal": false,
-"flags": []
-}
 },
 {
 "title": "PowerMax Architect",
@@ -5934,6 +5905,317 @@
 "Mentions US citizenship",
 "Mentions a security clearance"
 ]
+}
+},
+{
+"title": "DEEP LEARNING ENGINEER/LLM",
+"place": "",
+"portal": "Harnham",
+"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-deep-learning-engineer-llm-new-york/",
+"posted": null,
+"facts": {
+"skills": {
+"LLM": 2,
+"Deep learning": 2,
+"Generative AI": 1,
+"Computer vision": 1,
+"NLP": 1,
+"Python": 1,
+"PyTorch": 1,
+"TensorFlow": 1,
+"GCP": 1,
+"Docker": 1,
+"Azure": 1,
+"Kubernetes": 1,
+"AWS": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "AI ENGINEER",
+"place": "",
+"portal": "Harnham",
+"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-ai-engineer-new-york/",
+"posted": null,
+"facts": {
+"skills": {
+"LLM": 1,
+"Generative AI": 1,
+"RAG": 1,
+"Python": 1,
+"Prompt engineering": 1,
+"LangChain": 1,
+"PyTorch": 1,
+"TensorFlow": 1,
+"GCP": 1,
+"AWS": 1,
+"Azure": 1,
+"FastAPI": 1,
+"Kubernetes": 1,
+"CI/CD": 1,
+"Docker": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "MACHINE LEARNING ENGINEER",
+"place": "",
+"portal": "Harnham",
+"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-machine-learning-engineer-new-york-2/",
+"posted": null,
+"facts": {
+"skills": {
+"Machine learning": 2,
+"MLOps": 1,
+"SQL": 1,
+"Python": 1,
+"PyTorch": 1,
+"scikit-learn": 1,
+"TensorFlow": 1,
+"GCP": 1,
+"AWS": 1,
+"Azure": 1,
+"CI/CD": 1,
+"Docker": 1
+},
+"years": 2,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "DATA SCIENTIST",
+"place": "",
+"portal": "Harnham",
+"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-data-scientist-new-york-2/",
+"posted": null,
+"facts": {
+"skills": {
+"Machine learning": 1,
+"SQL": 1,
+"Python": 1,
+"Statistics": 1,
+"NumPy": 1,
+"Pandas": 1,
+"scikit-learn": 1,
+"Forecasting": 1,
+"Data pipelines": 1,
+"Databricks": 1,
+"Terraform": 1,
+"Azure": 1,
+"CI/CD": 1,
+"MLOps": 1,
+"IAM": 1,
+"DevOps": 1,
+"Compliance": 1,
+"ETL": 1,
+"Data modeling": 1,
+"Troubleshooting": 1,
+"Neo4j": 1,
+"Agile": 1,
+"Data analysis": 0.5
+},
+"years": 8,
+"degree": 0,
+"equal": false,
+"flags": [
+"May not sponsor visas"
+]
+}
+},
+{
+"title": "PROJECT MANAGER",
+"place": "",
+"portal": "Harnham",
+"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-project-manager-usa/",
+"posted": null,
+"facts": {
+"skills": {
+"Agile": 1,
+"Jira": 1,
+"Salesforce": 1,
+"Forecasting": 1,
+"Machine learning": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "AI ENGINEER",
+"place": "",
+"portal": "Harnham",
+"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-ai-engineer-new-york-4/",
+"posted": null,
+"facts": {
+"skills": {
+"Python": 1,
+"LLM": 1,
+"Azure": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "MACHINE LEARNING ENGINEER",
+"place": "",
+"portal": "Harnham",
+"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-machine-learning-engineer-new-york-3/",
+"posted": null,
+"facts": {
+"skills": {
+"Machine learning": 2,
+"GCP": 1,
+"LLM": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "AI ENGINEER",
+"place": "",
+"portal": "Harnham",
+"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-ai-engineer-new-york-2/",
+"posted": null,
+"facts": {
+"skills": {
+"Python": 1,
+"Azure": 1,
+"Data governance": 1,
+"Compliance": 1,
+"Informatica": 1,
+"Salesforce CRM": 1,
+"Snowflake": 1,
+"Power BI": 1,
+"SQL": 1,
+"Databricks": 1,
+"ETL": 1,
+"Lean": 1,
+"UX design": 1,
+"JavaScript": 1,
+"Django": 1,
+"React": 1,
+"TypeScript": 1,
+"LLM": 1,
+"Prompt engineering": 1,
+"RAG": 1,
+"Kubernetes": 1,
+"Docker": 1,
+"Data analysis": 1,
+"Statistics": 1,
+"Forecasting": 0.5,
+"Tableau": 0.5,
+"CI/CD": 1,
+"PostgreSQL": 1,
+"Terraform": 1,
+"Ansible": 1,
+"GCP": 0.5,
+"AWS": 0.5,
+"Datadog": 0.5,
+"Grafana": 0.5
+},
+"years": 7,
+"degree": 0,
+"equal": false,
+"flags": [
+"May not sponsor visas"
+]
+}
+},
+{
+"title": "AI ENGINEER",
+"place": "",
+"portal": "Harnham",
+"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-ai-engineer-new-york-3/",
+"posted": null,
+"facts": {
+"skills": {
+"Python": 1,
+"Troubleshooting": 1,
+"Azure": 1,
+"Auditing": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "ML ENGINEER (REINFORCEMENT LEARNING)",
+"place": "",
+"portal": "Harnham",
+"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-ml-engineer-reinforcement-learning-new-york/",
+"posted": null,
+"facts": {
+"skills": {
+"Machine learning": 1,
+"Quality assurance": 1,
+"GCP": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "PROJECT MANAGER",
+"place": "",
+"portal": "Harnham",
+"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-project-manager-new-york/",
+"posted": null,
+"facts": {
+"skills": {
+"Forecasting": 1,
+"Agile": 1,
+"Salesforce": 1,
+"Jira": 1,
+"Stakeholder management": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
+}
+},
+{
+"title": "DATABASE ENGINEER",
+"place": "",
+"portal": "Harnham",
+"url": "https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-database-engineer-new-york/",
+"posted": null,
+"facts": {
+"skills": {
+"PostgreSQL": 1,
+"SQL": 1,
+"CI/CD": 1,
+"Terraform": 1,
+"GCP": 1,
+"Jenkins": 1,
+"Ansible": 1
+},
+"years": 0,
+"degree": 0,
+"equal": false,
+"flags": []
 }
 }
 ]
